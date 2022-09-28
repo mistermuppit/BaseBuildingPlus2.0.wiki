@@ -72,7 +72,7 @@ Small door
     T2 door = frame + T1 door built + 15 nails + 5 sheet metal
     T3 door = frame + 15 nails + 5 sheet metal + 5 planks (can not be built if you have a T1 or T2 door built)
 
-Large slope wall (r/l)
+Large slope wall (R/L)
 
     Frame = 10 nails + 5 planks
 
@@ -84,6 +84,7 @@ Large slope wall (r/l)
 Large floor/roof
 
     Frame = 10 nails + 5 planks
+
     T1 wood = frame + 10 nails + 8 planks
     T2 metal = frame + T1 built + 3 sheet metal + 10 nails
     T3 concrete = frame + 2 concrete bricks + 1 mortar mix (shovel)
@@ -96,7 +97,7 @@ Small floor/roof
     T2 metal = frame + T1 built + 1 sheet metal + 5 nails
     T3 concrete = frame + 1 concrete bricks (shovel)
 
-Large hanger roof (r/l)
+Large hanger roof (R/L)
 
     Frame = 10 nails + 5 planks
 
@@ -133,16 +134,18 @@ Large floor/roof hatch
     T2 hatch = frame + T1 hatch + 10 nails + 4 sheet metal
     T3 reinforced hatch = frame + 5 planks+ 4 sheet metal + 20 nails
 
-Foundation / triangle foundation
+Foundation/triangle foundation
 
     Frame = 10 nails + 2 logs
+
     T1 wood floor = frame + 10 nails + 8 planks
     T2 metal floor = frame + T1 built + 3 sheet metal + 10 nails
     T3 concrete = frame + 2 concrete bricks + 1 mortar mix (shovel)
 
-Large gate (r/l)
+Large gate (R/L)
 
     Frame = 10 nails + 4 planks
+
     T1 wood = frame + 24 nails + 16 planks
     T2 metal = frame + T1 built + 4 sheet metal + 20 nails
     T3 concrete = frame + 3 concrete bricks + 1 mortar mix (shovel)
@@ -150,6 +153,7 @@ Large gate (r/l)
 Double garage door
 
     Frame = 10 nails + 4 planks
+
     T1 wood door (x2) = frame + 12 nails + 8 planks
     T2 metal door (x2) = frame + T1 door + 10 nails + 2 sheet metal
     T3 concrete (x2) = frame + 1 concrete bricks + 1 mortar mix (shovel)
@@ -157,6 +161,7 @@ Double garage door
 Single garage door
 
     Frame = 10 nails + 4 planks
+
     T1 wood = frame + 24 nails + 16 planks
     T2 metal = frame + T1 built + 4 sheet metal + 20 nails
     T3 concrete = frame + 3 concrete bricks + 1 mortar mix (shovel)
@@ -164,20 +169,25 @@ Single garage door
 Large window
 
     Frame = 10 nails + 5 planks
+
     T1 log = frame + 10 nails + 2 logs
     T1 plank = frame + 10 nails + 8 planks
     T2 metal = frame + T1 built + 4 sheet metal + 10 nails
     T3 concrete = frame + 3 concrete bricks + 1 mortar mix (shovel) ----
+
     T1 hatch = frame + 5 nails + 2 planks
     T2 hatch = frame + T1 hatch + 5 nails + 2 sheet metal
     T3 reinforced hatch = frame + 5 planks + 3 sheet metal + 10 nails
 
 Small window
 
-    T1 log = frame + 10 nails + 1 logs
+    Frame = 10 nails + 4 planks
+
+    T1 log = frame + 10 nails + 1 logs    
     T1 planks = frame + 10 nails + 3 planks
     T2 metal = frame + T1 built + 2 sheet metal + 10 nails
     T3 concrete = frame + 1 concrete bricks + 1 mortar mix (shovel) ----
+
     T1 hatch = frame + 5 nails + 2 planks
     T2 hatch = frame + T1 hatch + 5 nails + 2 sheet metal
     T3 reinforced hatch = frame + 5 planks + 2 sheet metal + 5 nails
@@ -185,19 +195,19 @@ Small window
 Barbwire barrier
 
     T1 frame = 10 nails + 2 logs
-    Barwire = 10 nails + 1 barbwire
+    Barbwire = 10 nails + 1 barbwire
 
 Chain link fence
 
     Frame = 10 nails + 2 sheet metal
     T2 fence = 10 nails + 2 sheet metal
-    Barwire = 10 nails + 1 barbwire
+    Barbwire = 10 nails + 1 barbwire
 
 Chain link gate
 
     Frame = 10 nails + 2 sheet metal
     T2 gate (x2) = 10 nails + 1 sheet metal
-    Barwire = 10 nails + 1 barbwire
+    Barbwire = 10 nails + 1 barbwire
 
 Metal floor mesh
 
