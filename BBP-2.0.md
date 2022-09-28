@@ -2,7 +2,7 @@
 * Server Configs
 * BBP item pack
 * Workbench, Crafting Book and Kits
-* Crafting Recipes
+* [Crafting Recipes](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Crafting-Recipes)
 * Snapping System
 * Advanced Rotation
 * Land Claim Kits
