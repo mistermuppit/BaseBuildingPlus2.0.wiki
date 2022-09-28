@@ -2,8 +2,16 @@
 
 * [Crafting Recipes](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Crafting-Recipes)
 * [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
+* 
+* 
+* 
+* 
 
 ## [BBP Legacy]()
-* [Crafting Recipes]()
-* [Crafting Recipes]()
-* [Crafting Recipes]()
+* 
+* 
+* 
+* 
+* 
+* 
+* 
