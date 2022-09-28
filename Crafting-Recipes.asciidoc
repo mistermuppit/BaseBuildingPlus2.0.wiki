@@ -173,7 +173,7 @@ Large window
     T1 log = frame + 10 nails + 2 logs
     T1 plank = frame + 10 nails + 8 planks
     T2 metal = frame + T1 built + 4 sheet metal + 10 nails
-    T3 concrete = frame + 3 concrete bricks + 1 mortar mix (shovel) ----
+    T3 concrete = frame + 3 concrete bricks + 1 mortar mix (shovel)
 
     T1 hatch = frame + 5 nails + 2 planks
     T2 hatch = frame + T1 hatch + 5 nails + 2 sheet metal
@@ -186,7 +186,7 @@ Small window
     T1 log = frame + 10 nails + 1 logs    
     T1 planks = frame + 10 nails + 3 planks
     T2 metal = frame + T1 built + 2 sheet metal + 10 nails
-    T3 concrete = frame + 1 concrete bricks + 1 mortar mix (shovel) ----
+    T3 concrete = frame + 1 concrete bricks + 1 mortar mix (shovel)
 
     T1 hatch = frame + 5 nails + 2 planks
     T2 hatch = frame + T1 hatch + 5 nails + 2 sheet metal
