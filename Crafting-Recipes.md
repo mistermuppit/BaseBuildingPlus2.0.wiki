@@ -181,7 +181,7 @@ Large window
 
 Small window
 
-    Frame = 10 nails + 4 planks
+    Frame = 10 nails + 3 planks
 
     T1 log = frame + 10 nails + 1 logs    
     T1 planks = frame + 10 nails + 3 planks
