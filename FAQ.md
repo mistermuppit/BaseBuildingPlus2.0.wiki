@@ -62,12 +62,11 @@ Then pack the mod and repack it into your server pack.
 If you know what you are doing you can edit other values if you desire.
 If you need any help join Discord and ask for help.
 
-==================================
-Default Health Values of each tier!
-T1 = 21,000
-T2 = 10,000 (T1 + 10,000) = 31,000
-T3 = 50,000
-==================================
+| Tier  | Default Health Value |
+| ------------- | ------------- |
+| T1  | 21,000  |
+| T2  | 10,000 (T1 + T2) = 31,000 |
+| T3  | 50,000  |
 
 FYI: T2 is set to 10,000 since once T2 breaks T1 is still standing.
 For reference the vanilla wood fence has a hitpoints value of 16000.
