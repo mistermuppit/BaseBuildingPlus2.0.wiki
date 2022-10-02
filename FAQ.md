@@ -13,9 +13,7 @@ However, we encourage you to try one of these two territory mods, they are super
 * Basic Territories: [https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)
 * Expansion Territory: [https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
 
-###  4. How to build a Door?
-[BaseBuildingPlus - How to build a door](https://www.youtube.com/watch?v=_Itcn-sZt2E)
-
+###  4. How to raid a Door?
 Doors are now T1, T2, T3. Build the tier wall and equal tier door to get the proper raid protection, for example T2 Wall and T2 Door = T2 Protection.
 
 ==Further Explanation==
@@ -25,23 +23,25 @@ T2 Wall + T1 Door = T1 Protection
 T2 Wall + T2 Door = T2 Protection
 T3 Wall + T3 Door = T3 Protection
 
+###  4. How to raid a Door?
+Check out [Tutorials]
+
 ###  5. How to build a Wall?
-[BaseBuildingPlus: How To Build A Wall](https://www.youtube.com/watch?v=cakhwcELr8U)
 
 ###  6. How to Snap?
-[BaseBuildingPlus: How To Snap](https://www.youtube.com/watch?v=egTzXkTMzvA)
+
 
 ###  7. How to Dismantle?
-[BaseBuildingPlus - How To Dismantle](https://www.youtube.com/watch?v=d71ajG6EIkc)
+
 
 ###  8. How to use Advanced Rotation?
-[BaseBuildingPlus: Advance Rotation](https://www.youtube.com/watch?v=w0BHVhS3FuY)
+
 
 ###  9. How to use the BBP Tape Measure?
-[BaseBuildingPlus - BBP Tape Measure](https://www.youtube.com/watch?v=Is3oQoD18wE)
+
 
 ###  10. How to use Carpets, Wallpaper and Plaster?
-[BaseBuildingPlus - Carpets, Wallpaper, Plaster](https://www.youtube.com/watch?v=LrR5GA0HCcc)
+
 
 ###  11. Can I make my own custom carpets, wallpaper and plaster?
 Yes, click the link for the required files: https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161
