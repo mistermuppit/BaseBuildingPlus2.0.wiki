@@ -65,7 +65,7 @@ If you need any help join Discord and ask for help.
 | Tier  | Default Health Value |
 | ------------- | ------------- |
 | T1  | 21,000  |
-| T2  | 10,000 (T1 + T2) = 31,000 |
+| T2  | 10,000 (T1 + T2 = 31,000) |
 | T3  | 50,000  |
 
 FYI: T2 is set to 10,000 since once T2 breaks T1 is still standing.
