@@ -1,3 +1,7 @@
+Chernarus
+Livonia
+Deer Isle
+
 Cement Mixers are static objects. They spawn in default locations. Server owners can adjust the locations by editing the coordinates in BBP_Settings.json. The time to create bricks can be configured in BBP_Settings.json.
 
 Cement Mixer locations for **Chernarus**.
