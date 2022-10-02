@@ -1,17 +1,18 @@
 ## [BBP 2.0](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0)
-
+* How to install?
+* Server Configs
+* BBP item pack
+* Workbench, Crafting Book and Kits
 * [Crafting Recipes](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Crafting-Recipes)
-* [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
+* Snapping System
+* Advanced Rotation
+* Land Claim Kits
+* Flags
+* Solar Panels
+* Wells
 * [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
-* 
-* 
-* 
+* Tutorials
+* FAQ
 
 ## BBP Legacy
-* 
-* 
-* 
-* 
-* 
-* 
 * 
