@@ -1,13 +1,16 @@
 ### How to build a door?
-* [Hennysea tutorial](https://www.youtube.com/watch?v=_Itcn-sZt2E)
+* [Hennysea tutorial - Doors](https://www.youtube.com/watch?v=_Itcn-sZt2E)
 ### How to build a Wall?
-* [Hennysea tutorial]()
+* [Hennysea tutorial - Walls](https://www.youtube.com/watch?v=cakhwcELr8U)
 ### How to Snap?
-* [Hennysea tutorial]()
+* [Hennysea tutorial - Snapping](https://www.youtube.com/watch?v=egTzXkTMzvA)
 ### How to Dismantle?
-* [Hennysea tutorial]()
+* [Hennysea tutorial - Dismantling](https://www.youtube.com/watch?v=d71ajG6EIkc)
 ### How to use Advanced Rotation?
-* [Hennysea tutorial]()
+* [Hennysea tutorial - Advanced Rotation](https://www.youtube.com/watch?v=w0BHVhS3FuY)
 ### How to use the BBP Tape Measure?
-* [Hennysea tutorial]()
+* [Hennysea tutorial - Tape Measure](https://www.youtube.com/watch?v=Is3oQoD18wE)
 ### How to use Carpets, Wallpaper and Plaster?
+* [Hennysea tutorial - Carpets/Wallpaper/Plaster](https://www.youtube.com/watch?v=LrR5GA0HCcc)
+### How to build basic structures?
+* [Mister Muppit tutorial - Basic Building](https://www.youtube.com/watch?v=Z2KjfaeaHNc)
