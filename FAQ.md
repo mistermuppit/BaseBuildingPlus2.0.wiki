@@ -1,2 +1,81 @@
 ###  1. How to Build, Snap, Dismantle, Rotate, Carpets, Wallpaper and Plaster?
 Check out [link to Tutorials].
+
+###  2. I want to be able to walk on holograms, can floors and roofs have collision?
+Yes, change the former setting to this: BBP_HologramHasCollision = 1
+That setting is located In this file: bbp_settings.json (make sure that is the server side file).
+
+###  3. Why can't I build Tier 3 (T3) structures, even with admin tools?
+For T3 buildings you need to use a shovel or an admin hammer.
+Dayz also updated the build actions, you can scroll through all possible actions with the mousewheel.
+If that doesn’t fix it you should turn off your VPP admin privileges.
+
+###  4. How can I use the Land Claim kit?
+Land Claim kits are in the bbp_item pack, you can enable them in the settings.
+However, we encourage you to try one of these two territory mods, they are superior.
+Basic Territories: https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445
+Expansion Territory: https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513
+
+###  5. How to build a Door?
+[BaseBuildingPlus - How to build a door](https://www.youtube.com/watch?v=_Itcn-sZt2E)
+
+Doors are now T1, T2, T3. Build the tier wall and equal tier door to get the proper raid protection, for example T2 Wall and T2 Door = T2 Protection.
+
+==Further Explanation==
+T1 Wall + T1 Door = T1 Protection
+T1 Wall + T2 Door = T1 Protection
+T2 Wall + T1 Door = T1 Protection
+T2 Wall + T2 Door = T2 Protection
+T3 Wall + T3 Door = T3 Protection
+
+###  6. How to build a Wall?
+[BaseBuildingPlus: How To Build A Wall](https://www.youtube.com/watch?v=cakhwcELr8U)
+
+###  7. How to Snap?
+[BaseBuildingPlus: How To Snap](https://www.youtube.com/watch?v=egTzXkTMzvA)
+
+###  8. How to Dismantle?
+[BaseBuildingPlus - How To Dismantle](https://www.youtube.com/watch?v=d71ajG6EIkc)
+
+###  9. How to use Advanced Rotation?
+[BaseBuildingPlus: Advance Rotation](https://www.youtube.com/watch?v=w0BHVhS3FuY)
+
+###  10. How to use the BBP Tape Measure?
+[BaseBuildingPlus - BBP Tape Measure](https://www.youtube.com/watch?v=Is3oQoD18wE)
+
+###  11. How to use Carpets, Wallpaper and Plaster?
+[BaseBuildingPlus - Carpets, Wallpaper, Plaster](https://www.youtube.com/watch?v=LrR5GA0HCcc)
+
+###  12. Can I make my own custom carpets, wallpaper and plaster?
+Yes, click the link for the required files: https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161
+Don’t forget to share them in the bbp-workshop channel if they are uploaded to the Steam workshop?
+
+###  13. How do I enable the Vanilla damage system?
+Repack either the BBP_Vanilla_Dmg.pbo or the BBP_Vanilla_Dmg_Doors.pbo into your server pack if you want to use the default values. They are located in the mods folder in the info/Enable_Vanilla_Dmg folder or in #bbp-files.
+
+BBP_Vanilla_Dmg = All parts can be destroyed with explosions!
+BBP_Vanilla_Dmg_Doors = Only doors, gates and hatches can be destroyed with explosions.
+
+If you want to edit the hitpoints of each tier open the config.cpp and only edit the values that have:
+//ONLY EDIT ME ((("hitpoints= "ADD YOUR DMG HERE"; //ONLY EDIT ME")))
+Then pack the mod and repack it into your server pack.
+If you know what you are doing you can edit other values if you desire.
+If you need any help join Discord and ask for help.
+
+==================================
+Default Health Values of each tier!
+T1 = 21,000
+T2 = 10,000 (T1 + 10,000) = 31,000
+T3 = 50,000
+==================================
+
+FYI: T2 is set to 10,000 since once T2 breaks T1 is still standing.
+For reference the vanilla wood fence has a hitpoints value of 16000.
+Yes, you can still use breaching_charge mod, with vanilla damage enabled. So more raiding options for players.
+You can find the pbo’s in the Discord channel: #bbp-files📁
+
+###  14. How come the Land Claim kits disappear when placed?
+Read this: https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125
+
+###  15. Is there a way to get build and/or dismantle information?
+Yes, through CF Tools.
