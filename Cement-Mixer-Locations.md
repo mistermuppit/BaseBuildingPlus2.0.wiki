@@ -1,6 +1,8 @@
-# Deer Isle
+[Go to Chernarus section](#chernarus)  
+[Go to Livonia section](#livonia)  
+[Go to Deer Isle section](#deer-isle)
 
-Cement Mixers are static objects. They spawn in default locations. Server owners can adjust the locations by editing the coordinates in BBP_Settings.json. The time to create bricks can be configured in BBP_Settings.json.
+Cement Mixers are static objects. They spawn in default locations. Server owners can adjust the coordinates and the time to create bricks by editing BBP_Settings.json.
 
 ## Chernarus
 ### `Elektrozavodsk`
@@ -82,7 +84,6 @@ SpawnObject( "BBP_Cement_Mixer", "10888.239258 333.284058 4383.608398", "16.3883
 ### `Dolnik`
 
 ![Dolnik](https://user-images.githubusercontent.com/114594967/193474385-baa6e6a9-960e-4a4c-a5bb-ed04f34ca8d0.png)
-***
 
 ## Deer Isle
 Provided by DrDoomSauce.
