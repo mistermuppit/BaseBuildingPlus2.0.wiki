@@ -1,15 +1,15 @@
-Chernarus
-Livonia
-Deer Isle
+# Chernarus
+# Livonia
+# Deer Isle
 
 Cement Mixers are static objects. They spawn in default locations. Server owners can adjust the locations by editing the coordinates in BBP_Settings.json. The time to create bricks can be configured in BBP_Settings.json.
 
-Cement Mixer locations for **Chernarus**.
+## Cement Mixer locations for **Chernarus**.
 
 
 ***
 
-Cement mixer locations for **Livonia** provided by **Boothy**.
+## Cement mixer locations for **Livonia** provided by **Boothy**.
 
 <pre><code>SpawnObject( "BBP_Cement_Mixer", "11424.311523 181.192352 9500.611328", "94.744873 1.076530 -1.791006" );
 SpawnObject( "BBP_Cement_Mixer", "6239.533691 187.715454 11272.064453", "-174.003143 0.094937 -0.181620" );
@@ -20,24 +20,36 @@ SpawnObject( "BBP_Cement_Mixer", "11662.257813 211.953064 344.840118", "-134.872
 SpawnObject( "BBP_Cement_Mixer", "10888.239258 333.284058 4383.608398", "16.388357 -7.060572 0.083464" );
 </code></pre>
 
-*SITNIK*
-!https://user-images.githubusercontent.com/114594967/193474373-40f88cec-d2fa-4544-a57e-50ff30ebf610.png!
-*BRENA*
-!https://user-images.githubusercontent.com/114594967/193474378-138eda98-f201-49a2-80e7-5d1226744e94.png!
-*ADAMOW*
-!https://user-images.githubusercontent.com/114594967/193474379-beeb3cf8-5d4d-401e-bae8-fee6f679983f.png!
-*ZALESIE*
-!https://user-images.githubusercontent.com/114594967/193474381-cfb21adc-6f88-4db1-9429-18d3226ef235.png!
-*NADBOR*
-!https://user-images.githubusercontent.com/114594967/193474383-a4164205-361e-4249-be4e-aa6b817b5a4f.png!
-*GIERALTOW*
-!https://user-images.githubusercontent.com/114594967/193474384-769f4a5b-b12e-47a8-9426-e3c21223b410.png!
-*DOLNIK*
-!https://user-images.githubusercontent.com/114594967/193474385-baa6e6a9-960e-4a4c-a5bb-ed04f34ca8d0.png!
+### `Sitnik`
 
+![Sitnik](https://user-images.githubusercontent.com/114594967/193474373-40f88cec-d2fa-4544-a57e-50ff30ebf610.png)
+
+### `Brena`
+
+![Brena](https://user-images.githubusercontent.com/114594967/193474378-138eda98-f201-49a2-80e7-5d1226744e94.png)
+
+### `Adamow`
+
+![Adamow](https://user-images.githubusercontent.com/114594967/193474379-beeb3cf8-5d4d-401e-bae8-fee6f679983f.png)
+
+### `Zalesie`
+
+![Zalesie](https://user-images.githubusercontent.com/114594967/193474381-cfb21adc-6f88-4db1-9429-18d3226ef235.png)
+
+### `Nadbor`
+
+![Nadbor](https://user-images.githubusercontent.com/114594967/193474383-a4164205-361e-4249-be4e-aa6b817b5a4f.png)
+
+### `Gieraltow`
+
+![Gieraltow](https://user-images.githubusercontent.com/114594967/193474384-769f4a5b-b12e-47a8-9426-e3c21223b410.png)
+
+### `Dolnik`
+
+![Dolnik](https://user-images.githubusercontent.com/114594967/193474385-baa6e6a9-960e-4a4c-a5bb-ed04f34ca8d0.png)
 ***
 
-Cement mixer locations for **Deer Isle** provided by **DrDoomSauce**.
+## Cement mixer locations for **Deer Isle** provided by **DrDoomSauce**.
 
 <pre><code>SpawnObject( "BBP_Cement_Mixer", "6788.576172 54.505531 2402.127686", "156.108673 89.876457 -96.958160" );
 SpawnObject( "BBP_Cement_Mixer", "6497.953125 43.957726 1786.824707", "-142.779175 89.876457 116.912659" );
