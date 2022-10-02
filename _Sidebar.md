@@ -11,8 +11,8 @@
 * Solar Panels
 * Wells
 * [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
-* Tutorials
-* FAQ
+* [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+* [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
 
 ## BBP Legacy
 * 
