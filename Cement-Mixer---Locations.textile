@@ -1,6 +1,8 @@
 Cement mixer locations for **Livonia** provided by **Boothy**.
 These are the locations: "https://imgur.com/a/tfxwg9R":https://imgur.com/a/tfxwg9R
 
+[link text](mistermuppit/BaseBuildingPlus2.0/Images/114594967/193474373-40f88cec-d2fa-4544-a57e-50ff30ebf610.png)
+
 <pre><code>SpawnObject( "BBP_Cement_Mixer", "11424.311523 181.192352 9500.611328", "94.744873 1.076530 -1.791006" );
 SpawnObject( "BBP_Cement_Mixer", "6239.533691 187.715454 11272.064453", "-174.003143 0.094937 -0.181620" );
 SpawnObject( "BBP_Cement_Mixer", "3090.781982 234.224503 6761.251465", "90.282021 -3.867756 -1.662549" );
