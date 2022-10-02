@@ -1,32 +1,50 @@
+# Deer Isle
+
 Cement Mixers are static objects. They spawn in default locations. Server owners can adjust the locations by editing the coordinates in BBP_Settings.json. The time to create bricks can be configured in BBP_Settings.json.
 
-## Cement Mixer locations for **Chernarus**.
-
+## Chernarus
 ### `Elektrozavodsk`
 10054.915039 1824.814575
+![Elektro2](https://user-images.githubusercontent.com/114594967/193476593-87db2fab-22fc-46b6-b426-b24a32bdea17.jpg)
+![Elektro1](https://user-images.githubusercontent.com/114594967/193476610-ea28d0bc-5ae7-49aa-bb12-93816999a6af.jpg)
 
 ### `Chernogorsk`
 8025.974121 3112.555664
+![Cherno2](https://user-images.githubusercontent.com/114594967/193476595-5ef75e37-c3b2-4118-b40f-930837d3285e.jpg)
+![Cherno1](https://user-images.githubusercontent.com/114594967/193476594-a8b6498d-3c6f-4d3a-8971-8936b1242988.jpg)
 
 ### `Zelenogorsk`
 2259.967285 5228.343262
+![Zelenogorsk2](https://user-images.githubusercontent.com/114594967/193476597-726f9f05-2262-4df9-b3fb-1f223d58aef3.jpg)
+![Zelenogorsk1](https://user-images.githubusercontent.com/114594967/193476596-47a7c734-034b-4274-85eb-75659034f1aa.jpg)
 
 ### `Solnichniy`
 13320.810547 6120.320313
+![Solnechny2](https://user-images.githubusercontent.com/114594967/193476601-f1c7ad4f-9e28-49a0-93df-bf3ebdce6100.jpg)
+![Solnechny1](https://user-images.githubusercontent.com/114594967/193476598-0a2ddfc5-0ca9-4fb5-9ae2-1471451986e6.jpg)
 
 ### `Novodmitrovsk`
 11916.333008 14286.380859
+![Novodmitrovsk2](https://user-images.githubusercontent.com/114594967/193476603-98877f21-4d7a-4f18-8f4e-12d8e1f6987b.jpg)
+![Novodmitrovsk1](https://user-images.githubusercontent.com/114594967/193476602-3f2a6cca-26e0-4841-a88c-1f9f9c506592.jpg)
 
 ### `Severograd`
 8005.100098 12594.500000
+![Severograd2](https://user-images.githubusercontent.com/114594967/193476605-b08346e0-748b-4a7f-a675-ce68e2a7fe24.jpg)
+![Severograd1](https://user-images.githubusercontent.com/114594967/193476604-a77ce269-aa18-46d5-b702-d6b439962787.jpg)
 
 ### `NWAF`
 5216.392578 9886.897461
+![NWAF2](https://user-images.githubusercontent.com/114594967/193476607-6654c90a-cb3b-4b34-8ae9-05341f1e89dc.jpg)
+![NWAF1](https://user-images.githubusercontent.com/114594967/193476606-e08ba0cb-2559-4773-be3a-8b3473642639.jpg)
 
 ### `Topolniki`
 2943.952881 12637.526367
+![Topolniki2](https://user-images.githubusercontent.com/114594967/193476609-96c9adc2-0bad-4fcd-b00e-a9e62ff631c0.jpg)
+![Topolniki1](https://user-images.githubusercontent.com/114594967/193476608-0d28efbe-9f39-4e4b-aa9e-4e8280dfcf8f.jpg)
 
-## Cement mixer locations for **Livonia** provided by **Boothy**.
+## Livonia
+Provided by **Boothy**
 
 <pre><code>SpawnObject( "BBP_Cement_Mixer", "11424.311523 181.192352 9500.611328", "94.744873 1.076530 -1.791006" );
 SpawnObject( "BBP_Cement_Mixer", "6239.533691 187.715454 11272.064453", "-174.003143 0.094937 -0.181620" );
@@ -66,7 +84,8 @@ SpawnObject( "BBP_Cement_Mixer", "10888.239258 333.284058 4383.608398", "16.3883
 ![Dolnik](https://user-images.githubusercontent.com/114594967/193474385-baa6e6a9-960e-4a4c-a5bb-ed04f34ca8d0.png)
 ***
 
-## Cement mixer locations for **Deer Isle** provided by **DrDoomSauce**.
+## Deer Isle
+Provided by DrDoomSauce.
 
 <pre><code>SpawnObject( "BBP_Cement_Mixer", "6788.576172 54.505531 2402.127686", "156.108673 89.876457 -96.958160" );
 SpawnObject( "BBP_Cement_Mixer", "6497.953125 43.957726 1786.824707", "-142.779175 89.876457 116.912659" );
