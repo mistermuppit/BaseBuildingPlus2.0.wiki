@@ -2,8 +2,29 @@ Cement Mixers are static objects. They spawn in default locations. Server owners
 
 ## Cement Mixer locations for **Chernarus**.
 
+### `Elektrozavodsk`
+10054.915039 1824.814575
 
-***
+### `Chernogorsk`
+8025.974121 3112.555664
+
+### `Zelenogorsk`
+2259.967285 5228.343262
+
+### `Solnichniy`
+13320.810547 6120.320313
+
+### `Novodmitrovsk`
+11916.333008 14286.380859
+
+### `Severograd`
+8005.100098 12594.500000
+
+### `NWAF`
+5216.392578 9886.897461
+
+### `Topolniki`
+2943.952881 12637.526367
 
 ## Cement mixer locations for **Livonia** provided by **Boothy**.
 
