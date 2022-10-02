@@ -11,4 +11,4 @@
 * Wells
 * [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
 * Tutorials
-* FAQ
+* [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
