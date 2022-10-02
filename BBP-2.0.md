@@ -9,6 +9,6 @@
 * Flags
 * Solar Panels
 * Wells
-* Cement Mixer (+ Locations)
+* [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
 * Tutorials
 * FAQ
