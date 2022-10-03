@@ -1,41 +1,39 @@
-### How to build basic structures?
-* [Mister Muppit tutorial - Basic Building](https://img.youtube.com/vi/Z2KjfaeaHNc)  
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Z2KjfaeaHNc/default.jpg)](https://www.youtube.com/watch?v=Z2KjfaeaHNc)
+# How to build basic structures?
+* [Mister Muppit tutorial - Basic Building](https://www.youtube.com/watch?v=Z2KjfaeaHNc)  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Z2KjfaeaHNc/default.jpg)](https://www.youtube.com/watch?v=Z2KjfaeaHNc)  
 
-### How to build a door?
+# How to build a door?
 * [Hennysea tutorial - Doors](https://www.youtube.com/watch?v=_Itcn-sZt2E)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/_Itcn-sZt2E/default.jpg)](https://www.youtube.com/watch?v=_Itcn-sZt2E)
 
-### How to build a Wall?
+# How to build a Wall?
 * [Hennysea tutorial - Walls](https://www.youtube.com/watch?v=cakhwcELr8U)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/cakhwcELr8U/default.jpg)](https://www.youtube.com/watch?v=cakhwcELr8U)
 
-### How to Snap?
+# How to Snap?
 * [Hennysea tutorial - Snapping](https://www.youtube.com/watch?v=egTzXkTMzvA)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/egTzXkTMzvA/default.jpg)](https://www.youtube.com/watch?v=egTzXkTMzvA)
 
-### How to Dismantle?
+# How to Dismantle?
 * [Hennysea tutorial - Dismantling](https://www.youtube.com/watch?v=d71ajG6EIkc)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/d71ajG6EIkc/default.jpg)](https://www.youtube.com/watch?v=d71ajG6EIkc)
-
 * [Mister Muppit tutorial - Dismantling](https://www.youtube.com/watch?v=WhwNTPZZOao)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/WhwNTPZZOao/default.jpg)](https://www.youtube.com/watch?v=WhwNTPZZOao)
 
-### How to use Advanced Rotation?
+# How to use Advanced Rotation?
 * [Hennysea tutorial - Advanced Rotation](https://www.youtube.com/watch?v=w0BHVhS3FuY)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/w0BHVhS3FuY/default.jpg)](https://www.youtube.com/watch?v=w0BHVhS3FuY)
-
 * [Mister Muppit tutorial - Advanced Rotation](https://www.youtube.com/watch?v=qJ6hNL-8GmY)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qJ6hNL-8GmY/default.jpg)](https://www.youtube.com/watch?v=qJ6hNL-8GmY)
 
-### How to use the Cement Mixer?
+# How to use the Cement Mixer?
 * [Mister Muppit tutorial - Cement Mixer](https://www.youtube.com/watch?v=6MeMEmZphK4)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/6MeMEmZphK4/default.jpg)](https://www.youtube.com/watch?v=6MeMEmZphK4)
 
-### How to use the BBP Tape Measure?
+# How to use the BBP Tape Measure?
 * [Hennysea tutorial - Tape Measure](https://www.youtube.com/watch?v=Is3oQoD18wE)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Is3oQoD18wE/default.jpg)](https://www.youtube.com/watch?v=Is3oQoD18wE)
 
-### How to use Carpets, Wallpaper and Plaster?
+# How to use Carpets, Wallpaper and Plaster?
 * [Hennysea tutorial - Carpets/Wallpaper/Plaster](https://www.youtube.com/watch?v=LrR5GA0HCcc)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/LrR5GA0HCcc/default.jpg)](https://www.youtube.com/watch?v=LrR5GA0HCcc)
