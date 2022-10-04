@@ -2,7 +2,7 @@
 * How to install?
 * Server Configs
 * BBP item pack
-* Workbench, Crafting Book and Kits
+* [Workbench, BBP Crafting Book and Kits](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Workbench,-BBP-Crafting-Book-and-Kits)
 * [Crafting Recipes](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Crafting-Recipes)
 * Snapping System
 * Advanced Rotation
