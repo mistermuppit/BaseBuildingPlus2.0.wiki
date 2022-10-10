@@ -16,11 +16,11 @@ However, we encourage you to try one of these two territory mods, they are super
 ###  4. How to raid a Door?
 Doors are now T1, T2, T3. Build the tier wall and equal tier door to get the proper raid protection, for example T2 Wall and T2 Door = T2 Protection.
 
-==Further Explanation==
-T1 Wall + T1 Door = T1 Protection
-T1 Wall + T2 Door = T1 Protection
-T2 Wall + T1 Door = T1 Protection
-T2 Wall + T2 Door = T2 Protection
+==Further Explanation==  
+T1 Wall + T1 Door = T1 Protection  
+T1 Wall + T2 Door = T1 Protection  
+T2 Wall + T1 Door = T1 Protection  
+T2 Wall + T2 Door = T2 Protection  
 T3 Wall + T3 Door = T3 Protection
 
 ###  4. How to raid a Door?
