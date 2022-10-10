@@ -90,7 +90,7 @@
     T2 metal = frame + T1 built + 3 sheet metal + 10 nails
     T3 concrete = frame + 2 concrete bricks + 1 mortar mix (shovel)
 
-### Small floor/roof
+## Small floor/roof
 
     Frame = 5 nails + 3 planks
 
