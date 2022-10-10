@@ -1,5 +1,5 @@
-## 1. I want to be able to walk on holograms, can floors and roofs have collision?
-Yes, to enable collision you can change the settings to this: BBP_HologramHasCollision = 1.  
+## 1. How can I walk on holograms?
+Yes, to enable collision for holograms you can change the following setting from 0 into 1: BBP_HologramHasCollision = 1.  
 That setting is located in this file: bbp_settings.json (make sure that is the file on the server side).
 
 ## 2. Why can't I build Tier 3 (T3) structures, even with admin tools?
