@@ -1,19 +1,19 @@
-###  1. I want to be able to walk on holograms, can floors and roofs have collision?
+## 1. I want to be able to walk on holograms, can floors and roofs have collision?
 Yes, to enable collision you can change the settings to this: BBP_HologramHasCollision = 1.  
 That setting is located in this file: bbp_settings.json (make sure that is the file on the server side).
 
-###  2. Why can't I build Tier 3 (T3) structures, even with admin tools?
+## 2. Why can't I build Tier 3 (T3) structures, even with admin tools?
 * To build T3 structures you need to use a shovel (or an admin hammer).
 * Dayz updated the build actions. Scroll through all possible actions with the mousewheel.
 * Turn off your VPP admin privileges.
 
-###  3. How can I use the Land Claim kit?
+## 3. How can I use the Land Claim kit?
 Land Claim kits are in the bbp_item pack, you can enable them in the settings.  
 However, we encourage you to try one of these two territory mods, they are superior.  
 * Basic Territories: [https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)
 * Expansion Territory: [https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
 
-###  4. How to raid a Door?
+## 4. How to raid a Door?
 Doors are now T1, T2, T3. Build the tier wall and equal tier door to get the proper raid protection, for example T2 Wall and T2 Door = T2 Protection.
 
 ==Further Explanation==  
@@ -23,33 +23,33 @@ T2 Wall + T1 Door = T1 Protection
 T2 Wall + T2 Door = T2 Protection  
 T3 Wall + T3 Door = T3 Protection
 
-###  4. How to raid a Door?
+## 4. How to raid a Door?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
 
-###  5. How to build a Wall?
+## 5. How to build a Wall?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
 
-###  6. How to Snap?
+## 6. How to Snap?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
 
-###  7. How to Dismantle?
+## 7. How to Dismantle?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
 
-###  8. How to use Advanced Rotation?
+## 8. How to use Advanced Rotation?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
 
-###  9. How to use the BBP Tape Measure?
+## 9. How to use the BBP Tape Measure?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)  
 BBP Tape Measure is not out of service.
 
-###  10. How to use Carpets, Wallpaper and Plaster?
+## 10. How to use Carpets, Wallpaper and Plaster?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
 
-###  11. Can I make my own custom carpets, wallpaper and plaster?
+## 11. Can I make my own custom carpets, wallpaper and plaster?
 Yes, click the link for the required files: https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161
 Don’t forget to share them in the bbp-workshop channel if they are uploaded to the Steam workshop?
 
-###  12. How do I enable the Vanilla damage system?
+## 12. How do I enable the Vanilla damage system?
 Repack either the BBP_Vanilla_Dmg.pbo or the BBP_Vanilla_Dmg_Doors.pbo into your server pack if you want to use the default values. They are located in the mods folder in the info/Enable_Vanilla_Dmg folder or in #bbp-files.
 
 BBP_Vanilla_Dmg = All parts can be destroyed with explosions!
@@ -72,8 +72,8 @@ For reference the vanilla wood fence has a hitpoints value of 16000.
 Yes, you can still use breaching_charge mod, with vanilla damage enabled. So more raiding options for players.
 You can find the pbo’s in the Discord channel: #bbp-files📁
 
-###  13. How come the Land Claim kits disappear when placed?
+## 13. How come the Land Claim kits disappear when placed?
 Read this: https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125
 
-###  14. Is there a way to get build and/or dismantle information?
+## 14. Is there a way to get build and/or dismantle information?
 Yes, through CF Tools.
