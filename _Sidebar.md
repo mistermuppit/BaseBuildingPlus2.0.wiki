@@ -1,5 +1,5 @@
 ## [BBP 2.0](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0)
-* Installation of BBP and BBP Item Pack
+* Installation of Mods - BBP and BBP Item Pack
 * Server Configs
 * BBP item pack
 * [Workbench, BBP Crafting Book and Kits](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Workbench,-BBP-Crafting-Book-and-Kits)
