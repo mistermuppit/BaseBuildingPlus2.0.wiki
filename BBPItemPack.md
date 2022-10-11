@@ -1,4 +1,4 @@
-These are all BBPItemPack items and their object names.
+These are all BBPItemPack items and their object names.  
 
 | ObjectName | Items |
 | ------------- | ------------- |
@@ -46,4 +46,4 @@ These are all BBPItemPack items and their object names.
 | BBP_Carpet_Roll | Carpet Roll |
 | BBP_Carpet_Base | Carpet Base |
 | BBP_Carpet_01 - BBP_Carpet_09 | Carpet 1 until 9 |
-| BBP_Mortar_Mix | MortarMix |
+| BBP_Mortar_Mix | Mortar Mix |
