@@ -27,5 +27,5 @@ merging means copy all files in a correct matter
 > Press enter above</types> and copy everything above </types> and SAVE!  
 Now start your server and have fun!  
 
-#bbp  
+# bbp  
 yada
