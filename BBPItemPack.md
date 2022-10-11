@@ -1,47 +1,49 @@
-These are the items and their object names.
+These are all BBPItemPack items and their object names.
 
-BBP_Land_Claim_FlagKit
-BBP_Land_Claim_Pole
-BBP_Land_Claim_Flag
-BBP_Admin_Land_Claim_Flag
-BBP_SolarPlus_PanelKit
-BBP_SolarPlus
-BBP_Wood_Storage
-BBP_Old_Lamp
-BBP_Floor_Lamp
-BBP_Sun_Shade
-BBP_Tape_Measure
-BBP_Painting_1
-BBP_Painting_2
-BBP_Painting_Landscape
-BBP_MagnetBox
-BBP_Magnet_A - BBP_Magnet_Z
-BBP_Letter_Large_A - BBP_Letter_Large_Z
-BBP_Golf
-BBP_Gang_Plug
-BBP_BedKit
-BBP_Bed
-BBP_Bedding
-BBP_SofaKit
-BBP_Sofa
-BBP_Step_LadderKit
-BBP_Step_Ladder
-BBP_Bucket
-BBP_WellKit
-BBP_Well
-BBP_Wheelbarrow
-BBP_Toilet
-BBP_Dance_FloorKit
-BBP_Dance_Floor
-BBP_Xmas_Tree
-BBP_XmasLights_9v
-BBP_XmasLights_Solar
-BBP_PhotoFrame_Portrait
-BBP_PhotoFrame_Landscape
-BBP_Blueprint_Expanded
-BBP_Mesh_Floor_Kit
-BBP_Mesh_Floor
-BBP_Carpet_Roll
-BBP_Carpet_Base
-BBP_Carpet_01 - BBP_Carpet_09
-BBP_Mortar_Mix
+| ObjectName | Items |
+| ------------- | ------------- |
+| BBP_Land_Claim_FlagKit | LandClaim Flag Kit |
+| BBP_Land_Claim_Pole | LandClaim Pole |
+| BBP_Land_Claim_Flag | LandClaim Flag |
+| BBP_Admin_Land_Claim_Flag | Admin LandClaim Flag |
+| BBP_SolarPlus_PanelKit | SolarPlus Panel Kit |
+| BBP_SolarPlus | SolarPlus |
+| BBP_Wood_Storage | Wood Storage |
+| BBP_Old_Lamp | Old Lamp |
+| BBP_Floor_Lamp | FloorLamp |
+| BBP_Sun_Shade | SunShade |
+| BBP_Tape_Measure | TapeMeasure |
+| BBP_Painting_1 | Painting |
+| BBP_Painting_2 | Painting |
+| BBP_Painting_Landscape | Painting Landscape |
+| BBP_MagnetBox | MagnetBox |
+| BBP_Magnet_A - BBP_Magnet_Z | Magnet A until Z |
+| BBP_Letter_Large_A - BBP_Letter_Large_Z | Large Letter A until Z |
+| BBP_Golf | Golf |
+| BBP_Gang_Plug | Gang Plug |
+| BBP_BedKit | BedKit |
+| BBP_Bed | Bed |
+| BBP_Bedding | Bedding |
+| BBP_SofaKit | SofaKit |
+| BBP_Sofa | Sofa |
+| BBP_Step_LadderKit | StepLadder Kit |
+| BBP_Step_Ladder | StepLadder |
+| BBP_Bucket | Bucket |
+| BBP_WellKit | WellKit |
+| BBP_Well | Well |
+| BBP_Wheelbarrow | Wheelbarrow |
+| BBP_Toilet | Toilet |
+| BBP_Dance_FloorKit | DanceFloor Kit |
+| BBP_Dance_Floor | DanceFloor |
+| BBP_Xmas_Tree | Xmas Tree |
+| BBP_XmasLights_9v | XmasLights 9v |
+| BBP_XmasLights_Solar | XmasLights Solar |
+| BBP_PhotoFrame_Portrait | PhotoFrame Portrait |
+| BBP_PhotoFrame_Landscape | PhotoFrame Landscape |
+| BBP_Blueprint_Expanded | Blueprint Expanded |
+| BBP_Mesh_Floor_Kit | MeshFloor Kit |
+| BBP_Mesh_Floor | MeshFloor |
+| BBP_Carpet_Roll | Carpet Roll |
+| BBP_Carpet_Base | Carpet Base |
+| BBP_Carpet_01 - BBP_Carpet_09 | Carpet 1 until 9 |
+| BBP_Mortar_Mix | MortarMix |
