@@ -8,9 +8,9 @@
 To Do
 
 # BBPItemPack
-In **Steam** go to **Community** then to **Workshop** 
+In **Steam** go to **Community** then to **Workshop**  
 Search for **Dayz** then search for **BBPItemPack**  
-BBP Item Pack By Chopper  
+BBPItemPack By Chopper  
 Subscribe  
 library > DayZ > Play > Play Dayz  
 Mods  
