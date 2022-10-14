@@ -6,10 +6,10 @@
 * [Crafting Recipes](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Crafting-Recipes)
 * Snapping System
 * Advanced Rotation
-* [The Land Claim Kit](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0)
-* [The Flag](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0)
-* [The Solar Panels](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0)
-* [The Well](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0)
+* [The Land Claim Kit]()
+* [The Flag]()
+* [The Solar Panels]()
+* [The Well](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/The-Well)
 * [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
 * [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
 * [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
