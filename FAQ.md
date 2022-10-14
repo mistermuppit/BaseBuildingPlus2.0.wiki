@@ -40,7 +40,7 @@ Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/T
 
 ## 9. How to use the BBP Tape Measure?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)  
-BBP Tape Measure is not out of service.
+BBP Tape Measure is currently out of service.
 
 ## 10. How to use Carpets, Wallpaper and Plaster?
 Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
