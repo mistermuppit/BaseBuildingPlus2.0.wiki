@@ -1,9 +1,17 @@
-## [BBP 2.0](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0)
-* [Installation of BBP and BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Installation-of-BBP-and-BBPItemPack)
-* Server Configs
-* [BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack)
+## BBP 2.0
+* [Home](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0)
+
+## FAQ
+* [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
+
+## Tutorials
+* [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+
+## Crafting
 * [Workbench & BBP Crafting Book & Kits](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Workbench-&-BBP-Crafting-Book-&-Kits)
 * [Crafting Recipes](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Crafting-Recipes)
+
+## Features
 * Snapping System
 * Advanced Rotation
 * [The Land Claim Kit]
@@ -11,8 +19,12 @@
 * [The Solar Panels]
 * [The Well](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/The-Well)
 * [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
-* [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
-* [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
+
+## Mod
+* [Installation of BBP and BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Installation-of-BBP-and-BBPItemPack)
+* Server Configs
+* [BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack)
+
 
 ## BBP Legacy
 * 
