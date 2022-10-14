@@ -8,7 +8,7 @@
 * Land Claim Kits
 * Flags
 * Solar Panels
-* Wells
+* [Wells]()
 * [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
 * [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
 * [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
