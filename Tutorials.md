@@ -30,6 +30,11 @@
 * [Mister Muppit tutorial - Cement Mixer](https://www.youtube.com/watch?v=6MeMEmZphK4)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/6MeMEmZphK4/default.jpg)](https://www.youtube.com/watch?v=6MeMEmZphK4)
 
+## How to build the Well?
+* [Mister Muppit tutorial - The Well](https://www.youtube.com/watch?v=BN_stFbvNoM)  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BN_stFbvNoM/default.jpg)](https://www.youtube.com/watch?v=BN_stFbvNoM)
+
+
 ## How to use the BBP Tape Measure?
 * [Hennysea tutorial - Tape Measure](https://www.youtube.com/watch?v=Is3oQoD18wE)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Is3oQoD18wE/default.jpg)](https://www.youtube.com/watch?v=Is3oQoD18wE)
