@@ -1,11 +1,9 @@
 # BBP Video Tutorials
 
 ## How to build BASIC STRUCTURES?
-[![IMAGE ALT TEXT HERE]<img align="right" src="https://img.youtube.com/vi/Z2KjfaeaHNc/default.jpg"> ](https://www.youtube.com/watch?v=Z2KjfaeaHNc)  
- 
-
+[<img align="right" src="https://img.youtube.com/vi/Z2KjfaeaHNc/default.jpg">](https://www.youtube.com/watch?v=Z2KjfaeaHNc)
 * [Mister Muppit tutorial - Basic Building](https://www.youtube.com/watch?v=Z2KjfaeaHNc)  
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Z2KjfaeaHNc/default.jpg)](https://www.youtube.com/watch?v=Z2KjfaeaHNc)  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Z2KjfaeaHNc/default.jpg)](https://www.youtube.com/watch?v=Z2KjfaeaHNc)
 
 ## How to build DOORS?
 * [Hennysea tutorial - Doors](https://www.youtube.com/watch?v=_Itcn-sZt2E)  
