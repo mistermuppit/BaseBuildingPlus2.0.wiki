@@ -23,7 +23,7 @@
 ## Mod
 * [Installation of BBP and BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Installation-of-BBP-and-BBPItemPack)
 * [BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack)
-* Server Configs
+* Server Config
 
 ## BBP Legacy
 * [BBP Legacy](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki)
