@@ -5,7 +5,7 @@
 * [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
 
 ## Video Tutorials
-* [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+* [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## Crafting
 * [Workbench & BBP Crafting Book & Kits](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Workbench-&-BBP-Crafting-Book-&-Kits)
