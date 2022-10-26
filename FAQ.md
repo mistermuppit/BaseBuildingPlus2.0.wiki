@@ -26,26 +26,25 @@ T2 Wall + T2 Door = T2 Protection
 T3 Wall + T3 Door = T3 Protection
 
 ## 4. How to raid a Door?
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 5. How to build a Wall?
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 6. How to Snap?
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 7. How to Dismantle?
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 8. How to use Advanced Rotation?
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 9. How to use the BBP Tape Measure?
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)  
-BBP Tape Measure is currently out of service.
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)  
 
 ## 10. How to use Carpets, Wallpaper and Plaster?
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 11. Can I make my own custom carpets, wallpaper and plaster?
 Yes, click the link for the required files: https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161
