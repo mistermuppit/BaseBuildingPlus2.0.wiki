@@ -1,4 +1,6 @@
 # Server Config
 
 All files are saved as .txt files.  
-In order to use them they have to be either copy pasted into your file, or the extension has to be changed to .xml or .json etc.
+To use the files either copy the text into your own file, or change the extension to .xml or .json etc.
+
+[BBP_types.xml](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/9873787/BBP_types.txt)
