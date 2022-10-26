@@ -1,4 +1,4 @@
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials) for a video guide on how to use the Cement Mixer.
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials) for a video guide on how to use the Cement Mixer.
 
 [Go to Chernarus section](#chernarus)  
 [Go to Livonia section](#livonia)  
