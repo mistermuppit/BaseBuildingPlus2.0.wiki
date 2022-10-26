@@ -1,8 +1,7 @@
 # How to build a well?
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials) for a video guide on how to create the Well.
+Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials) for a video guide on how to create the Well.  
 
 The well is only available in the **BBPItemPack**.  
-
 To start building you need to combine a well bucket with a rope. This will craft a **Well Kit**.  
 
 You can place the well kit anywhere, however the hologram will disappear if placed further than 1 meter from your character.  
