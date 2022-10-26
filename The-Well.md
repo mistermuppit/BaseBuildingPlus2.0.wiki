@@ -1,6 +1,6 @@
 # How to build a Well?
 
-Check out [Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Tutorials) for a video guide on how to create the Well.  
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials) for a video guide on how to create the Well.  
 
 The well is only available in the **BBPItemPack**.  
 To start building you need to combine a well bucket with a rope. This will craft a **Well Kit**.  
