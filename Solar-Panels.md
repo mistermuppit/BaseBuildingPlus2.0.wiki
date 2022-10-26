@@ -1,5 +1,3 @@
-## How to use the Solar Panel:  
-
 Step 1. Place a Solar Panel in direct sunlight. It will not switch on if it's it covered.  
 Step 2. Attach a Truck Battery to the Solar Panel and Turn the Solar Panel on.  
 Step 3. Attach a Cable Reel or 4plug Socket to the Solar Panel.  
