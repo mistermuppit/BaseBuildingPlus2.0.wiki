@@ -23,6 +23,6 @@
 ## Mod
 * [Installation of BBP and BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Installation-of-BBP-and-BBPItemPack)
 * [BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack)
-* Server Configs
+* [Server Configs](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Server-Config)
 
 
