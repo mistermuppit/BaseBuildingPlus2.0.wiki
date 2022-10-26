@@ -1,3 +1,5 @@
+# Frequently Asked Questions
+
 ## 1. How can I walk on holograms?
 Yes, to enable collision for holograms you can change the following setting from 0 into 1: BBP_HologramHasCollision = 1.  
 That setting is located in this file: bbp_settings.json (make sure that is the file on the server side).
