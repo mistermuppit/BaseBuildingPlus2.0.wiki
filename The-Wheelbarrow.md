@@ -1,5 +1,3 @@
-## How to use The Wheelbarrow:
-
 <img src="https://user-images.githubusercontent.com/114594967/198152354-6391b1e5-15af-4718-acb2-0e1735a99d5a.png" width="400" height="400" align="right">
 
 The Wheelbarrow is an easy way to carry lots of materials.  
