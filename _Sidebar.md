@@ -16,7 +16,7 @@
 * Advanced Rotation
 * [The Land Claim Kit]
 * [The Flag]
-* [The Solar Panels](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Solar-Panels)
+* [Solar Panels](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Solar-Panels)
 * [The Well](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/The-Well)
 * [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
 
