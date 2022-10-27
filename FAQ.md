@@ -48,7 +48,7 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 
 ## 11. Can I make my own custom carpets, wallpaper and plaster?
 Yes, you need to download the following required files: [BaseBuildingPlusExamples](https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161).  
-Don’t forget to share them in the [bbp-workshop channel](https://discord.com/channels/551088611504816171/976864124623523960) once they are uploaded to the Steam workshop.
+Don’t forget to share them in: [bbp-workshop🔨](https://discord.com/channels/551088611504816171/976864124623523960) once they are uploaded to the Steam workshop.
 
 ## 12. How do I enable the Vanilla damage system?
 Repack either the BBP_Vanilla_Dmg.pbo or the BBP_Vanilla_Dmg_Doors.pbo into your server pack if you want to use the default values. They are located in the mods folder in the info/Enable_Vanilla_Dmg folder or in #bbp-files.
@@ -71,10 +71,10 @@ If you need any help join Discord and ask for help.
 FYI: T2 is set to 10,000 since once T2 breaks T1 is still standing.
 For reference the vanilla wood fence has a hitpoints value of 16000.
 Yes, you can still use breaching_charge mod, with vanilla damage enabled. So more raiding options for players.
-You can find the pbo’s in the Discord channel: #bbp-files📁
+You can find the pbo’s in the Discord channel: [bbp-files📁](https://discord.com/channels/551088611504816171/966062922310762507).
 
 ## 13. How come the Land Claim kits disappear when placed?
-You can download a fix on Discord [BBP_Pole_Fix.pbo](https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125).
+You can download a fix on Discord: [BBP_Pole_Fix.pbo](https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125).
 
 ## 14. Is there a way to get build and/or dismantle information?
 Yes, through CF Tools.
