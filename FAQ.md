@@ -12,8 +12,8 @@ That setting is located in this file: bbp_settings.json (make sure that is the f
 ## 3. How can I use the Land Claim kit?
 Land Claim kits are in the bbp_item pack, you can enable them in the settings.  
 However, we encourage you to try one of these two territory mods, they are superior.  
-* Basic Territories: [https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)
-* Expansion Territory: [https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
+* [Link to Basic Territories](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)
+* [Link to Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
 
 ## 4. How to raid a Door?
 Doors are now T1, T2, T3. Build the tier wall and equal tier door to get the proper raid protection, for example T2 Wall and T2 Door = T2 Protection.
