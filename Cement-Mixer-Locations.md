@@ -44,8 +44,8 @@ Cement Mixers are static objects. They spawn in default locations. Server owners
 
 ## `Topolniki`
 2943.952881 12637.526367
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476609-96c9adc2-0bad-4fcd-b00e-a9e62ff631c0.jpg)
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476608-0d28efbe-9f39-4e4b-aa9e-4e8280dfcf8f.jpg)
+<img src="" title="Map View">(https://user-images.githubusercontent.com/114594967/193476609-96c9adc2-0bad-4fcd-b00e-a9e62ff631c0.jpg)
+<img src="" title="Map View">(https://user-images.githubusercontent.com/114594967/193476608-0d28efbe-9f39-4e4b-aa9e-4e8280dfcf8f.jpg)
 
 # Livonia
 Provided by **Boothy**
@@ -61,31 +61,31 @@ SpawnObject( "BBP_Cement_Mixer", "10888.239258 333.284058 4383.608398", "16.3883
 
 ## `Sitnik`
 
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193474373-40f88cec-d2fa-4544-a57e-50ff30ebf610.png)
+<img src="https://user-images.githubusercontent.com/114594967/193474373-40f88cec-d2fa-4544-a57e-50ff30ebf610.png" title="Sitnik Map View">
 
 ## `Brena`
 
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193474378-138eda98-f201-49a2-80e7-5d1226744e94.png)
+<img src="https://user-images.githubusercontent.com/114594967/193474378-138eda98-f201-49a2-80e7-5d1226744e94.png" title="Brena Map View">
 
 ## `Adamow`
 
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193474379-beeb3cf8-5d4d-401e-bae8-fee6f679983f.png)
+<img src="https://user-images.githubusercontent.com/114594967/193474379-beeb3cf8-5d4d-401e-bae8-fee6f679983f.png" title="Adamow Map View">
 
 ## `Zalesie`
 
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193474381-cfb21adc-6f88-4db1-9429-18d3226ef235.png)
+<img src="https://user-images.githubusercontent.com/114594967/193474381-cfb21adc-6f88-4db1-9429-18d3226ef235.png" title="Zalesie Map View">
 
 ## `Nadbor`
 
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193474383-a4164205-361e-4249-be4e-aa6b817b5a4f.png)
+<img src="https://user-images.githubusercontent.com/114594967/193474383-a4164205-361e-4249-be4e-aa6b817b5a4f.png" title="Nadbor Map View">
 
 ## `Gieraltow`
 
-<img src="https://user-images.githubusercontent.com/114594967/193474384-769f4a5b-b12e-47a8-9426-e3c21223b410.png" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193474384-769f4a5b-b12e-47a8-9426-e3c21223b410.png" title="Gieraltow Map View">
 
 ## `Dolnik`
 
-<img src="https://user-images.githubusercontent.com/114594967/193474385-baa6e6a9-960e-4a4c-a5bb-ed04f34ca8d0.png" title="Dolnik">
+<img src="https://user-images.githubusercontent.com/114594967/193474385-baa6e6a9-960e-4a4c-a5bb-ed04f34ca8d0.png" title="Dolnik Map View">
 
 # Deer Isle
 Provided by DrDoomSauce.
