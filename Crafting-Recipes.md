@@ -1,4 +1,4 @@
-# What are the Tools and Materials needed?
+# Tools and Materials needed
 
 ## Workbench
     5 planks + 1 BBP book
