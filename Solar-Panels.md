@@ -11,4 +11,4 @@ Step 5. Turn on the electrical device.
 * The Truck Battery will act as a catalyst to allow the Solar Panel to produce power while the sun is down.  
 * You can turn off the Solar Panel to cut the power to all electronics at once.
 
-![SolarPanel](https://user-images.githubusercontent.com/114594967/198147789-3ebe3ca1-f0d7-4bd0-96f6-e36cd8c67b65.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/198147789-3ebe3ca1-f0d7-4bd0-96f6-e36cd8c67b65.jpg" title="Solar Panel")
