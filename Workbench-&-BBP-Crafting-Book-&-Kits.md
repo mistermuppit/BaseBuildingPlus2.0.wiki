@@ -2,6 +2,9 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 
 <img src="https://user-images.githubusercontent.com/114594967/198351942-b2030e9c-c3f2-493a-896d-ab59d16dfeb9.png" width="200" height="200" align="right">
 
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+
+
 ## Workbench
 
 The workbench can be created by combining 5 planks and a BBP Crafting Book. After combining it turns into a kit and also returns the BBP Crafting Book. The kit can be placed down and the BBP Crafting Book can be inserted. Now the Workbench is ready to create kits. Press F to read.
