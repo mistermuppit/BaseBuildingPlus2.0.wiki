@@ -15,6 +15,7 @@ This can only be found or bought at a trader. You can not craft it.
 ## Kits
 Every kit costs 3 planks and 3 nails.
 
+<img src="https://user-images.githubusercontent.com/114594967/198351934-6e98392a-59e0-4d69-92c9-fc1b37981647.png" title="Workbench">
 
 ![BBP_Workbench](https://user-images.githubusercontent.com/114594967/198351934-6e98392a-59e0-4d69-92c9-fc1b37981647.png title="BBP Crafting Book")
 ![BBP_BOOK](https://user-images.githubusercontent.com/114594967/198351942-b2030e9c-c3f2-493a-896d-ab59d16dfeb9.png)
