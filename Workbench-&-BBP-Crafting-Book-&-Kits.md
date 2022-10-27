@@ -20,5 +20,6 @@ You can not craft it.
 ## Kits
 Every kit costs 3 planks and 3 nails.  
 Drag the planks and nails into the workbench to create kits.
+If there are enough materials, there will be an option to craft a kit.
 
 <img src="https://user-images.githubusercontent.com/114594967/198351934-6e98392a-59e0-4d69-92c9-fc1b37981647.png" title="Workbench">
