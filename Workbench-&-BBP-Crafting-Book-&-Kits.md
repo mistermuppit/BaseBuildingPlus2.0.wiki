@@ -1,6 +1,6 @@
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials) for a video guide on how to do basic building.
 
-<img src="https://user-images.githubusercontent.com/114594967/198351942-b2030e9c-c3f2-493a-896d-ab59d16dfeb9.png" width="250" height="250" align="right">
+<img src="https://user-images.githubusercontent.com/114594967/198351942-b2030e9c-c3f2-493a-896d-ab59d16dfeb9.png" width="200" height="200" align="right">
 
 ## Workbench
 
@@ -9,7 +9,7 @@ The workbench can be created by combining 5 planks and a BBP Crafting Book. Afte
 ## BBP Crafting Book
 This can only be found or bought at a trader. You can not craft it.
 
-<img src="https://user-images.githubusercontent.com/114594967/198351950-21b92caf-70c2-4f50-b3f0-ac2af70c0f8e.png" width="250" height="250" align="right">
+<img src="https://user-images.githubusercontent.com/114594967/198351950-21b92caf-70c2-4f50-b3f0-ac2af70c0f8e.png" width="200" height="200" align="right">
 
 ## Kits
 Every kit costs 3 planks and 3 nails.
