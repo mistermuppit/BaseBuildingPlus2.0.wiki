@@ -74,7 +74,7 @@ Yes, you can still use breaching_charge mod, with vanilla damage enabled. So mor
 You can find the pbo’s in the Discord channel: #bbp-files📁
 
 ## 13. How come the Land Claim kits disappear when placed?
-Read this: https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125
+You can download a fix on Discord [BBP_Pole_Fix.pbo](https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125).
 
 ## 14. Is there a way to get build and/or dismantle information?
 Yes, through CF Tools.
