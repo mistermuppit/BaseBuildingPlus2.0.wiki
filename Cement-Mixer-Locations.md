@@ -81,11 +81,11 @@ SpawnObject( "BBP_Cement_Mixer", "10888.239258 333.284058 4383.608398", "16.3883
 
 ## `Gieraltow`
 
-<img src="(https://user-images.githubusercontent.com/114594967/193474384-769f4a5b-b12e-47a8-9426-e3c21223b410.png)" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193474384-769f4a5b-b12e-47a8-9426-e3c21223b410.png" title="">
 
 ## `Dolnik`
 
-<img src="(https://user-images.githubusercontent.com/114594967/193474385-baa6e6a9-960e-4a4c-a5bb-ed04f34ca8d0.png)" title="Dolnik">
+<img src="https://user-images.githubusercontent.com/114594967/193474385-baa6e6a9-960e-4a4c-a5bb-ed04f34ca8d0.png" title="Dolnik">
 
 # Deer Isle
 Provided by DrDoomSauce.
