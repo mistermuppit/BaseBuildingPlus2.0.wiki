@@ -10,9 +10,9 @@ The kit can be placed down and the BBP Crafting Book can be inserted.
 Now the Workbench is ready to create kits.  
 Press F to read.
 
-## BBP Crafting Book
-
 <img src="https://user-images.githubusercontent.com/114594967/198351950-21b92caf-70c2-4f50-b3f0-ac2af70c0f8e.png" width="200" height="200" align="right" title="Kit">
+
+## BBP Crafting Book
 
 This can only be found or bought at a trader.  
 You can not craft it.
