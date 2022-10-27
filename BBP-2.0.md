@@ -13,7 +13,7 @@
 
 ## Features
 * Snapping System
-* Advanced Rotation
+* [Advanced Rotation](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Advanced-Rotation)
 * [The Land Claim Kit]
 * [The Flag]
 * [Solar Panels](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Solar-Panels)
