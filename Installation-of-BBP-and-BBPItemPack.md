@@ -1,7 +1,7 @@
 # How to Install BBP and BBPItemPack?
 
 ## [Go to BBP](#bbp)
-##  [Go to BBPItemPack](#bbpitempack)
+## [Go to BBPItemPack](#bbpitempack)
 ## [Go to BBP Legacy](#bbplegacy)
 
 # BBP
