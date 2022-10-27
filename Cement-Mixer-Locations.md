@@ -9,43 +9,43 @@ Cement Mixers are static objects. They spawn in default locations. Server owners
 # Chernarus
 ## `Elektrozavodsk`
 10054.915039 1824.814575
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476593-87db2fab-22fc-46b6-b426-b24a32bdea17.jpg)
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476610-ea28d0bc-5ae7-49aa-bb12-93816999a6af.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/193476593-87db2fab-22fc-46b6-b426-b24a32bdea17.jpg" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193476610-ea28d0bc-5ae7-49aa-bb12-93816999a6af.jpg" title="">
 
 ## `Chernogorsk`
 8025.974121 3112.555664
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476595-5ef75e37-c3b2-4118-b40f-930837d3285e.jpg)
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476594-a8b6498d-3c6f-4d3a-8971-8936b1242988.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/193476595-5ef75e37-c3b2-4118-b40f-930837d3285e.jpg" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193476594-a8b6498d-3c6f-4d3a-8971-8936b1242988.jpg" title="">
 
 ## `Zelenogorsk`
 2259.967285 5228.343262
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476597-726f9f05-2262-4df9-b3fb-1f223d58aef3.jpg)
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476596-47a7c734-034b-4274-85eb-75659034f1aa.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/193476597-726f9f05-2262-4df9-b3fb-1f223d58aef3.jpg" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193476596-47a7c734-034b-4274-85eb-75659034f1aa.jpg" title="">
 
 ## `Solnichniy`
 13320.810547 6120.320313
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476601-f1c7ad4f-9e28-49a0-93df-bf3ebdce6100.jpg)
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476598-0a2ddfc5-0ca9-4fb5-9ae2-1471451986e6.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/193476601-f1c7ad4f-9e28-49a0-93df-bf3ebdce6100.jpg" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193476598-0a2ddfc5-0ca9-4fb5-9ae2-1471451986e6.jpg" title="">
 
 ## `Novodmitrovsk`
 11916.333008 14286.380859
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476603-98877f21-4d7a-4f18-8f4e-12d8e1f6987b.jpg)
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476602-3f2a6cca-26e0-4841-a88c-1f9f9c506592.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/193476603-98877f21-4d7a-4f18-8f4e-12d8e1f6987b.jpg" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193476602-3f2a6cca-26e0-4841-a88c-1f9f9c506592.jpg" title="">
 
 ## `Severograd`
 8005.100098 12594.500000
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476605-b08346e0-748b-4a7f-a675-ce68e2a7fe24.jpg)
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476604-a77ce269-aa18-46d5-b702-d6b439962787.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/193476605-b08346e0-748b-4a7f-a675-ce68e2a7fe24.jpg" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193476604-a77ce269-aa18-46d5-b702-d6b439962787.jpg" title="">
 
 ## `NWAF`
 5216.392578 9886.897461
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476607-6654c90a-cb3b-4b34-8ae9-05341f1e89dc.jpg)
-<img src="" title="">(https://user-images.githubusercontent.com/114594967/193476606-e08ba0cb-2559-4773-be3a-8b3473642639.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/193476607-6654c90a-cb3b-4b34-8ae9-05341f1e89dc.jpg" title="">
+<img src="https://user-images.githubusercontent.com/114594967/193476606-e08ba0cb-2559-4773-be3a-8b3473642639.jpg" title="">
 
 ## `Topolniki`
 2943.952881 12637.526367
-<img src="" title="Map View">(https://user-images.githubusercontent.com/114594967/193476609-96c9adc2-0bad-4fcd-b00e-a9e62ff631c0.jpg)
-<img src="" title="Map View">(https://user-images.githubusercontent.com/114594967/193476608-0d28efbe-9f39-4e4b-aa9e-4e8280dfcf8f.jpg)
+<img src="https://user-images.githubusercontent.com/114594967/193476609-96c9adc2-0bad-4fcd-b00e-a9e62ff631c0.jpg" title="Map View">
+<img src="https://user-images.githubusercontent.com/114594967/193476608-0d28efbe-9f39-4e4b-aa9e-4e8280dfcf8f.jpg" title="Map View">
 
 # Livonia
 Provided by **Boothy**
