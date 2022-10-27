@@ -12,8 +12,8 @@ That setting is located in this file: bbp_settings.json (make sure that is the f
 ## 3. How can I use the Land Claim kit?
 Land Claim kits are in the bbp_item pack, you can enable them in the settings.  
 However, we encourage you to try one of these two territory mods, they are superior.  
-* [Link to Basic Territories](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)
-* [Link to Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
+* [Basic Territories](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)
+* [Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
 
 ## 4. How to raid a Door?
 Doors are now T1, T2, T3. Build the tier wall and equal tier door to get the proper raid protection, for example T2 Wall and T2 Door = T2 Protection.
@@ -47,7 +47,7 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 11. Can I make my own custom carpets, wallpaper and plaster?
-Yes, click the link for the required files: https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161
+Yes, click the link for the required files [BaseBuildingPlusExamples](https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161)
 Don’t forget to share them in the [bbp-workshop channel](https://discord.com/channels/551088611504816171/976864124623523960) if they are uploaded to the Steam workshop?
 
 ## 12. How do I enable the Vanilla damage system?
