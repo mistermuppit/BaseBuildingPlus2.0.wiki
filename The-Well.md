@@ -21,3 +21,5 @@ After you start building the well, you can't dismantle it anymore. The only way 
 | Stage 5 | 8 Stones + 2 Mortar Mix | Shovel | No |
 | Shaft | 8 Stones + 2 Mortar Mix | Shovel | No |
 | Frame | 4 Logs + 12 Planks + 40 Nails + 1 Metal Sheet| Hatchet | Yes |
+
+<img scr="https://user-images.githubusercontent.com/114594967/198389989-6328fa56-df04-4bf3-ae92-7f281ed9b13b.png" title="Well">
