@@ -9,8 +9,7 @@ The workbench can be created by combining 5 planks and a BBP Crafting Book. Afte
 <img src="https://user-images.githubusercontent.com/114594967/198351942-b2030e9c-c3f2-493a-896d-ab59d16dfeb9.png" width="200" height="200" align="right">
 
 ## BBP Crafting Book
-This can only be found or bought at a trader.  
-You can not craft it.
+This can only be found or bought at a trader. You can not craft it.
 
 <img src="https://user-images.githubusercontent.com/114594967/198351950-21b92caf-70c2-4f50-b3f0-ac2af70c0f8e.png" width="138" height="138" align="right">
 
