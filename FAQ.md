@@ -47,7 +47,7 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 11. Can I make my own custom carpets, wallpaper and plaster?
-Yes, with the required files: [BaseBuildingPlusExamples](https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161).  
+Yes, you need to download the following required files: [BaseBuildingPlusExamples](https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161).  
 Don’t forget to share them in the [bbp-workshop channel](https://discord.com/channels/551088611504816171/976864124623523960) once they are uploaded to the Steam workshop.
 
 ## 12. How do I enable the Vanilla damage system?
