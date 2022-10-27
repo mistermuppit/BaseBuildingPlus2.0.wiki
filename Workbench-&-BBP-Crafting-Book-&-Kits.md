@@ -7,13 +7,15 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 The workbench can be created by combining 5 planks and a BBP Crafting Book.  
 After combining it turns into a kit and also returns the BBP Crafting Book.  
 The kit can be placed down and the BBP Crafting Book can be inserted.  
-Now the Workbench is ready to create kits. Press F to read.
+Now the Workbench is ready to create kits.  
+Press F to read.
 
 ## BBP Crafting Book
 
 <img src="https://user-images.githubusercontent.com/114594967/198351950-21b92caf-70c2-4f50-b3f0-ac2af70c0f8e.png" width="200" height="200" align="right" title="Kit">
 
-This can only be found or bought at a trader. You can not craft it.
+This can only be found or bought at a trader.  
+You can not craft it.
 
 ## Kits
 Every kit costs 3 planks and 3 nails.
