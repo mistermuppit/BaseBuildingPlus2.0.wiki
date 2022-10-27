@@ -48,7 +48,7 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 
 ## 11. Can I make my own custom carpets, wallpaper and plaster?
 Yes, click the link for the required files: https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161
-Don’t forget to share them in the bbp-workshop channel if they are uploaded to the Steam workshop?
+Don’t forget to share them in the [bbp-workshop channel](https://discord.com/channels/551088611504816171/976864124623523960) if they are uploaded to the Steam workshop?
 
 ## 12. How do I enable the Vanilla damage system?
 Repack either the BBP_Vanilla_Dmg.pbo or the BBP_Vanilla_Dmg_Doors.pbo into your server pack if you want to use the default values. They are located in the mods folder in the info/Enable_Vanilla_Dmg folder or in #bbp-files.
