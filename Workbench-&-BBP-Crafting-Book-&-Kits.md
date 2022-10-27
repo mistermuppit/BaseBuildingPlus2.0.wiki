@@ -1,6 +1,6 @@
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials) for a video guide on how to do basic building.
 
-![alt text](<img src="https://user-images.githubusercontent.com/114594967/198351942-b2030e9c-c3f2-493a-896d-ab59d16dfeb9.png" width="200" height="200" align="right">)
+![alt text]<img src="https://user-images.githubusercontent.com/114594967/198351942-b2030e9c-c3f2-493a-896d-ab59d16dfeb9.png" width="200" height="200" align="right"  title="Smiley face">
 
 ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 
