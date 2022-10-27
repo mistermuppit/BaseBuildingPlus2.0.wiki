@@ -18,6 +18,7 @@ This can only be found or bought at a trader.
 You can not craft it.
 
 ## Kits
-Every kit costs 3 planks and 3 nails.
+Every kit costs 3 planks and 3 nails.  
+Drag the planks and nails into the workbench to create kits.
 
 <img src="https://user-images.githubusercontent.com/114594967/198351934-6e98392a-59e0-4d69-92c9-fc1b37981647.png" title="Workbench">
