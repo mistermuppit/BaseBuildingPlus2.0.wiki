@@ -10,13 +10,13 @@ That setting is located in this file: bbp_settings.json (make sure that is the f
 * Turn off your VPP admin privileges.
 
 ## 3. How can I use the Land Claim kit?
-Land Claim kits are in the bbp_item pack, you can enable them in the settings.  
+Land Claim kits are in the BBPItemPack, you can enable them in the settings.  
 However, we encourage you to try one of these two territory mods, they are superior.  
 * [Basic Territories](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)
 * [Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
 
 ## 4. How to raid a Door?
-Doors are now T1, T2, T3. Build the tier wall and equal tier door to get the proper raid protection, for example T2 Wall and T2 Door = T2 Protection.
+Doors now have Tiers: T1, T2, T3. Build the tier wall and equal tier door to get the proper raid protection, for example T2 Wall and T2 Door = T2 Protection.
 
 ==Further Explanation==  
 T1 Wall + T1 Door = T1 Protection  
@@ -31,7 +31,7 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 ## 5. How to build a Wall?
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
-## 6. How to Snap?
+## 6. How to use Snapping?
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
 ## 7. How to Dismantle?
@@ -46,7 +46,7 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 ## 10. How to use Carpets, Wallpaper and Plaster?
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
-## 11. Can I make my own custom carpets, wallpaper and plaster?
+## 11. Can I make my own custom Carpets, Wallpaper and Plaster?
 Yes, you need to download the following required files: [BaseBuildingPlusExamples](https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161).  
 Don’t forget to share them in: [bbp-workshop🔨](https://discord.com/channels/551088611504816171/976864124623523960) once they are uploaded to the Steam workshop.
 
@@ -78,3 +78,9 @@ You can download a fix on Discord: [BBP_Pole_Fix.pbo](https://discord.com/channe
 
 ## 14. Is there a way to get build and/or dismantle information?
 Yes, through CF Tools.
+
+## 15. How can I stop my items and holograms (chests, furniture, boxes, etc.) to stop snapping onto building structures?
+Download this mod on Steam: [hologram fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2878310242)
+
+## 15. How do I dismantle the Cement Mixer?
+You can use a Wrench.
