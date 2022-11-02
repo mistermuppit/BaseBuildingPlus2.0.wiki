@@ -74,13 +74,13 @@ Yes, you can still use breaching_charge mod, with vanilla damage enabled. So mor
 You can find the pbo’s in the Discord channel: [bbp-files📁](https://discord.com/channels/551088611504816171/966062922310762507).
 
 ## 13. How come the Land Claim kits disappear when placed?
-You can download a fix on Discord: [BBP_Pole_Fix.pbo](https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125).
+Download this fix on Discord: [BBP_Pole_Fix.pbo](https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125).
 
 ## 14. Is there a way to get build and/or dismantle information?
 Yes, through CF Tools.
 
 ## 15. How can I stop my items and holograms (chests, furniture, boxes, etc.) to stop snapping onto building structures?
-Download this mod on Steam: [hologram fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2878310242)
+Download this fix on Steam: [hologram fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2878310242)
 
 ## 15. How do I dismantle the Cement Mixer?
-You can use a Wrench.
+Use a Wrench.
