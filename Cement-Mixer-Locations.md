@@ -4,7 +4,9 @@ Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/
 [Go to Livonia section](#livonia)  
 [Go to Deer Isle section](#deer-isle)
 
-Cement Mixers are static objects. They spawn in default locations. Server owners can adjust the coordinates and the time to create bricks by editing BBP_Settings.json.
+Cement Mixers are static objects. They spawn in default locations. Server owners can adjust the coordinates and the time to create Bricks by editing BBP_Settings.json.
+
+After placing a Cement Mixer it can be dismantled with a Wrench.
 
 # Chernarus
 ## `Elektrozavodsk`
