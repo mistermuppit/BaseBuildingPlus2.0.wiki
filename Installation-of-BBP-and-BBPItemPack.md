@@ -5,7 +5,7 @@
 ## [Go to BBP Legacy](#bbplegacy)
 
 # BBP
-To Do
+Check out
 
 # BBPItemPack
 In **Steam** go to **Community** then to **Workshop**  
