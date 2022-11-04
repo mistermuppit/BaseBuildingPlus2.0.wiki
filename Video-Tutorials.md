@@ -1,5 +1,9 @@
 # BBP Video Tutorials
 
+## How to install BBP?
+* [Mister Muppit tutorial - Install BBP Mod](https://www.youtube.com/watch?v=NVkecDBfzPQ)  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/NVkecDBfzPQ/default.jpg)](https://www.youtube.com/watch?v=NVkecDBfzPQ)
+
 ## How to use BASIC BUILDING?
 * [Mister Muppit tutorial - Basic Building](https://www.youtube.com/watch?v=Z2KjfaeaHNc)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Z2KjfaeaHNc/default.jpg)](https://www.youtube.com/watch?v=Z2KjfaeaHNc)
