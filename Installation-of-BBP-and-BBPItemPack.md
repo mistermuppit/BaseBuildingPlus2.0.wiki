@@ -5,7 +5,7 @@
 ## [Go to BBP Legacy](#bbplegacy)
 
 # BBP
-Check out
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials) for a video guide on how to completely install BBP.  
 
 # BBPItemPack
 In **Steam** go to **Community** then to **Workshop**  
