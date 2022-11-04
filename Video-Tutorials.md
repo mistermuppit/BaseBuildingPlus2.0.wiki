@@ -1,6 +1,6 @@
 # BBP Video Tutorials
 
-## How to install BBP?
+## How to install the BBP MOD?
 * [Mister Muppit tutorial - Install BBP Mod](https://www.youtube.com/watch?v=NVkecDBfzPQ)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/NVkecDBfzPQ/default.jpg)](https://www.youtube.com/watch?v=NVkecDBfzPQ)
 
