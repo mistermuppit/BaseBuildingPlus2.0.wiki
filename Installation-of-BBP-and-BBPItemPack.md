@@ -8,12 +8,12 @@
 ![BBP2](https://user-images.githubusercontent.com/114594967/200784232-540ba262-469c-4e31-9f4d-89184ca67f69.png)
 ![BBPItemPack](https://user-images.githubusercontent.com/114594967/200784235-c3ab2e89-61d6-404b-a36d-4a8573d2fd65.png)
 
-# BBP <img src="https://user-images.githubusercontent.com/114594967/200784232-540ba262-469c-4e31-9f4d-89184ca67f69.png" align="right">
+# BBP <img src="https://user-images.githubusercontent.com/114594967/200784232-540ba262-469c-4e31-9f4d-89184ca67f69.png" align="right" title="BBP2.0">
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials) for a video guide on how to completely install BBP.  
 
 In Steam go to Community then to Workshop.  
 Search for Dayz then search for **BaseBuildingPlus** (without spaces).  
-Subscribe to the mod, a checkmark should appear and Steam will download the files.  
+Subscribe to the mod (by Chopper), a checkmark should appear and Steam will download the files.  
 Subscribe to the required files: CF.  
 Go to the Steam Library and Play DayZ.
 If it asks DayZ or DayZ Client, choose DayZ.  
@@ -30,7 +30,7 @@ Enjoy!
 # BBPItemPack
 In Steam go to Community then to Workshop.  
 Search for Dayz then search for **BBPItemPack** (without spaces).  
-Subscribe to the mod, a checkmark should appear and Steam will download the files.  
+Subscribe to the mod (by Chopper), a checkmark should appear and Steam will download the files.  
 Go to the Steam Library and Play DayZ.
 If it asks DayZ or DayZ Client, choose DayZ.  
 This will open a browser screen.  
@@ -47,7 +47,7 @@ Enjoy!
 In Steam go to Community then to Workshop.  
 Search for Dayz then search for **Base Building Plus Legacy**.  
 This does not work with BBP2.0 or BBPItemPack.  
-Subscribe to the mod, a checkmark should appear and Steam will download the files.  
+Subscribe to the mod (by Chopper), a checkmark should appear and Steam will download the files.  
 Go to the Steam Library and Play DayZ.
 If it asks DayZ or DayZ Client, choose DayZ.  
 This will open a browser screen.  
