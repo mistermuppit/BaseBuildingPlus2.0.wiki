@@ -84,7 +84,7 @@ Yes, through CF Tools.
 Download this fix on Steam: [hologram fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2878310242)
 
 ## 15. How do I dismantle the Cement Mixer?
-Use a Wrench.
+You can dismantle the Cement Mixer with a Wrench.
 
 ## 16. I have Expansion and BBP and I'm experiencing issues with BBP, what can I do?
 A completely wipe of the server is necessary before adding and after deleting certain Expansion items.
