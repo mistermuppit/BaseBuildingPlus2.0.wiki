@@ -4,10 +4,6 @@
 ## [Go to BBPItemPack](#bbpitempack)
 ## [Go to BBP Legacy](#bbplegacy)
 
-![BBP_legacy](https://user-images.githubusercontent.com/114594967/200784225-8364c831-c916-47e4-83a0-e7674077b6a0.png)
-![BBP2](https://user-images.githubusercontent.com/114594967/200784232-540ba262-469c-4e31-9f4d-89184ca67f69.png)
-![BBPItemPack](https://user-images.githubusercontent.com/114594967/200784235-c3ab2e89-61d6-404b-a36d-4a8573d2fd65.png)
-
 # BBP <img src="https://user-images.githubusercontent.com/114594967/200784232-540ba262-469c-4e31-9f4d-89184ca67f69.png" align="right" title="BBP 2.0">
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials) for a video guide on how to completely install BBP.  
 
