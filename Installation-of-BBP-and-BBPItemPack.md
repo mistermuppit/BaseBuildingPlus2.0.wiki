@@ -1,8 +1,8 @@
 # How to Install BBP and BBPItemPack?
 
-## [Go to BBP](#bbp)
-## [Go to BBPItemPack](#bbpitempack)
-## [Go to BBP Legacy](#bbplegacy)
+## [Go to BBP](#BBP)
+## [Go to BBPItemPack](#BBPItemPack)
+## [Go to BBP Legacy](#BBPLegacy)
 
 # BBP <img src="https://user-images.githubusercontent.com/114594967/200784232-540ba262-469c-4e31-9f4d-89184ca67f69.png" align="right" title="BBP 2.0">
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials) for a video guide on how to completely install BBP.  
