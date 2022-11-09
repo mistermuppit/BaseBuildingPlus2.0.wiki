@@ -23,7 +23,7 @@
 
 ## Mod
 * [Installation of BBP and BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Installation-of-BBP-and-BBPItemPack)
-* [BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack)
+* [BBPItemPack Objects](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack-Objects)
 * [Server Config](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Server-Config)
 
 ## BBP Legacy
