@@ -85,5 +85,8 @@ Download this fix on Steam: [hologram fix](https://steamcommunity.com/sharedfile
 ## 15. How do I dismantle the Cement Mixer?
 Use a Wrench.
 
-## 16. I have Expansion and BBP and I'm experiencing issues.
-A completely wipe of the server is necessary after deleting or before adding certain Expansion items.
+## 16. I have Expansion and BBP and I'm experiencing issues with BBP, what can I do?
+A completely wipe of the server is necessary before adding and after deleting certain Expansion items.
+
+## 17. How do I get rid of a Compile Error?
+Compile errors can have many reasons. Sometimes there is a mod loaded in your hosting service that should not be there. Double check the mod list on the server.
