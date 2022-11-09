@@ -65,7 +65,7 @@ These are all BBP items and their object names.
 | BBP_Floor_Hatch_Kit | Floor Hatch Kit |
 | BBP_Foundation_Kit | Foundation Kit |
 | BBP_Gate_Kit | Gate Kit |
-| BBP_SGate_Kit | Small Gate Kit |
+| BBP_SGate_Kit | Single Gate Kit |
 | BBP_Half_Wall_Kit | Half Wall Kit |
 | BBP_Pillar_Kit | Pillar  Kit |
 | BBP_Ramp_Kit | Ramp Kit |
