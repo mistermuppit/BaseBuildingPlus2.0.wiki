@@ -1,7 +1,8 @@
 # Frequently Asked Questions
 
 ## 1. How can I walk on holograms?
-This is possible by enabling collision for holograms. Change the following setting from 0 into 1: BBP_HologramHasCollision = 1.  
+This is possible by enabling collision for holograms.
+Change the following setting from 0 into 1: BBP_HologramHasCollision = 1.  
 That setting is located in this file: bbp_settings.json (make sure that is the file on the server side).
 
 ## 2. Why can't I build Tier 3 (T3) structures, even with admin tools?
