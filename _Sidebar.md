@@ -14,8 +14,8 @@
 ## Features
 * [Snapping System](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Snapping-System)
 * [Advanced Rotation](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Advanced-Rotation)
-* [The Land Claim Kit]
-* [The Flag]
+* [The Land Claim Kit](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/The-Land-Claim-Kit)
+* [The Flag](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/The-Flag)
 * [Solar Panels](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Solar-Panels)
 * [The Well](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/The-Well)
 * [Cement Mixer Locations](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Cement-Mixer-Locations)
