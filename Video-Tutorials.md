@@ -38,13 +38,13 @@
 * [Mister Muppit tutorial - Cement Mixer](https://www.youtube.com/watch?v=6MeMEmZphK4)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/6MeMEmZphK4/default.jpg)](https://www.youtube.com/watch?v=6MeMEmZphK4)
 
-## How to build the WELL?
-* [Mister Muppit tutorial - The Well](https://www.youtube.com/watch?v=BN_stFbvNoM)  
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BN_stFbvNoM/default.jpg)](https://www.youtube.com/watch?v=BN_stFbvNoM)
-
 ## How to use CARPETS, WALLPAPER and PLASTER?
 * [Hennysea tutorial - Carpets/Wallpaper/Plaster](https://www.youtube.com/watch?v=LrR5GA0HCcc)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/LrR5GA0HCcc/default.jpg)](https://www.youtube.com/watch?v=LrR5GA0HCcc)
+
+## How to build the WELL?
+* [Mister Muppit tutorial - The Well](https://www.youtube.com/watch?v=BN_stFbvNoM)  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BN_stFbvNoM/default.jpg)](https://www.youtube.com/watch?v=BN_stFbvNoM)
 
 ## How to use the BBP TAPE MEASURE?
 * [Hennysea tutorial - Tape Measure](https://www.youtube.com/watch?v=Is3oQoD18wE)  
