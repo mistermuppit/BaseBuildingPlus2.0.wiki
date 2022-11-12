@@ -4,6 +4,9 @@
 ## FAQ
 * [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
 
+## BBP Discord
+* [BBP Discord](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-Discord)
+
 ## Video Tutorials
 * [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
