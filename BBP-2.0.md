@@ -6,6 +6,9 @@
 ## FAQ
 * [FAQ](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/FAQ)
 
+## BBP Discord
+* [BBP Discord](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-Discord)
+
 ## Video Tutorials
 * [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
 
@@ -27,5 +30,3 @@
 * [Installation of BBP and BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Installation-of-BBP-and-BBPItemPack)
 * [BBPItemPack Objects](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack-Objects)
 * [Server Configs](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Server-Config)
-
-
