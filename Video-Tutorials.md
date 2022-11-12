@@ -31,6 +31,8 @@
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/w0BHVhS3FuY/default.jpg)](https://www.youtube.com/watch?v=w0BHVhS3FuY)
 * [Mister Muppit tutorial - Advanced Rotation](https://www.youtube.com/watch?v=qJ6hNL-8GmY)  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qJ6hNL-8GmY/default.jpg)](https://www.youtube.com/watch?v=qJ6hNL-8GmY)
+* [Mister Muppit tutorial - More on Advanced Rotation](https://www.youtube.com/watch?v=CvKccwEi_i4)  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/CvKccwEi_i4/default.jpg)](https://www.youtube.com/watch?v=CvKccwEi_i4)
 
 ## How to use the CEMENT MIXER?
 * [Mister Muppit tutorial - Cement Mixer](https://www.youtube.com/watch?v=6MeMEmZphK4)  
