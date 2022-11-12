@@ -93,5 +93,4 @@ A completely wipe of the server is necessary before adding and after deleting ce
 Compile errors can have many reasons. Sometimes there is a mod loaded in your hosting service that should not be there. Double check the mod list on the server.
 
 ## 18. Is your question not in here and are you not getting answers in the Discord?
-Try the new DayZ allround helpdesk: Utopia  
-https://discord.gg/adKUYu4NB8
+Try joining the DayZ allround helpdesk Discord: [Utopia](https://discord.gg/adKUYu4NB8)
