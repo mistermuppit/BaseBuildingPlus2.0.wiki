@@ -12,7 +12,7 @@
 * [Crafting Recipes](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Crafting-Recipes)
 
 ## Features
-* Snapping System
+* [Snapping System](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Snapping-System)
 * [Advanced Rotation](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Advanced-Rotation)
 * [The Land Claim Kit]
 * [The Flag]
