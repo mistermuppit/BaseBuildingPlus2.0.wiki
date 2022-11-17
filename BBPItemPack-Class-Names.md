@@ -1,8 +1,8 @@
 # BBPItemPack Objects
 
-These are all BBPItemPack items and their object names.  
+These are all BBPItemPack Class Names and their Item Names.  
 
-| ObjectName | Items |
+| Class Name | Item Names |
 | ------------- | ------------- |
 | BBP_Land_Claim_FlagKit | Land Claim Flag Kit |
 | BBP_Land_Claim_Pole | Land Claim Pole |
