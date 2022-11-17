@@ -1,64 +1,10 @@
-# BBPItemPack Objects
+## BBP 2.0 Class Names
 
-These are all BBPItemPack items and their object names.  
+These are all BBP 2.0 Class Names and their Item Names.  
 
-| ObjectName | Items |
+| **Class Name** | **Item Names** |
 | ------------- | ------------- |
-| **====KITS====** | **====KITS====** |
-| BBP_Land_Claim_FlagKit | Land Claim Flag Kit |
-| BBP_Land_Claim_Pole | Land Claim Pole |
-| BBP_Land_Claim_Flag | Land Claim Flag |
-| BBP_Admin_Land_Claim_Flag | Admin Land Claim Flag |
-| BBP_SolarPlus_PanelKit | Solar Plus Panel Kit |
-| BBP_SolarPlus | Solar Plus |
-| BBP_Wood_Storage | Wood Storage |
-| BBP_Old_Lamp | Old Lamp |
-| BBP_Floor_Lamp | Floor Lamp |
-| BBP_Sun_Shade | Sun Shade |
-| BBP_Tape_Measure | Tape Measure |
-| BBP_Painting_1 | Painting |
-| BBP_Painting_2 | Painting |
-| BBP_Painting_Landscape | Painting Landscape |
-| BBP_MagnetBox | Magnet Box |
-| BBP_Magnet_A - BBP_Magnet_Z | All Magnets |
-| BBP_Letter_Large_A - BBP_Letter_Large_Z | All Large Letters |
-| BBP_Golf | Golf |
-| BBP_Gang_Plug | Gang Plug |
-| BBP_BedKit | Bed Kit |
-| BBP_Bed | Bed |
-| BBP_Bedding | Bedding |
-| BBP_SofaKit | Sofa Kit |
-| BBP_Sofa | Sofa |
-| BBP_Step_LadderKit | Step Ladder Kit |
-| BBP_Step_Ladder | Step Ladder |
-| BBP_Bucket | Bucket |
-| BBP_WellKit | Well Kit |
-| BBP_Well | Well |
-| BBP_Wheelbarrow | Wheelbarrow |
-| BBP_Toilet | Toilet |
-| BBP_Dance_FloorKit | Dance Floor Kit |
-| BBP_Dance_Floor | Dance Floor |
-| BBP_Xmas_Tree | Xmas Tree |
-| BBP_XmasLights_9v | Xmas Lights 9v |
-| BBP_XmasLights_Solar | Xmas Lights Solar |
-| BBP_PhotoFrame_Portrait | Photo Frame Portrait |
-| BBP_PhotoFrame_Landscape | Photo Frame Landscape |
-| BBP_Blueprint_Expanded | Blueprint Expanded |
-| BBP_Mesh_Floor_Kit | Mesh Floor Kit |
-| BBP_Mesh_Floor | Mesh Floor |
-| BBP_Carpet_Roll | Carpet Roll |
-| BBP_Carpet_Base | Carpet Base |
-| BBP_Carpet_01 - BBP_Carpet_09 | All Carpets |
-| BBP_Mortar_Mix | Mortar Mix |
-
-
-
-# BBP Objects
-
-These are all BBP items and their object names.  
-
-| ObjectName | Items |
-| ------------- | ------------- |
+| **==KITS==** | **==KITS==** |
 | BBP_Wall_Kit | Wall Kit |
 | BBP_Door_Kit | Door Kit |
 | BBP_Floor_Kit | Floor Kit |
@@ -78,6 +24,7 @@ These are all BBP items and their object names.
 | BBP_Triangle_Floor_Kit | Triangle Floor Kit |
 | BBP_Triangle_Roof_Kit | Triangle Roof Kit |
 | BBP_Window_Kit | Window Kit |
+| **==BASE PARTS==** | **==BASE PARTS==** |
 | BBP_Bwall | Big Wall |
 | BBP_Swall | Small Wall |
 | BBP_BDoor | Big Door |
@@ -108,6 +55,7 @@ These are all BBP items and their object names.
 | BBP_Triangle_Broof | Big Triangle Roof |
 | BBP_BWindow | Big Window |
 | BBP_SWindow | Small Window |
+| **==OTHER ITEMS==** | **==OTHER ITEMS==** |
 | BBP_Cement | Cement Mix |
 | BBP_Mortar_Mix | Mortar Mix |
 | BBP_Concrete_Brick_Pile | Concrete Brick Pile |
@@ -119,3 +67,12 @@ These are all BBP items and their object names.
 | BBP_Step_Ladder_Kit | Step Ladder Kit |
 | BBP_Workbench_Kit | Workbench Kit |
 | BBP_Cement_Mixer_Static | Cement Mixer |
+| **==EXAMPLE DECOR==** | **==EXAMPLE DECOR==** |
+| BBP_Carpet_1 | 
+| BBP_Carpet_2 | 
+| BBP_Plaster_1 | 
+| BBP_Plaster_2 | 
+| BBP_WallPaper_1 | 
+| BBP_WallPaper_2 | 
+| BBP_WallPaper_Mural_1 | 
+| BBP_WallPaper_Mural_2 | 
