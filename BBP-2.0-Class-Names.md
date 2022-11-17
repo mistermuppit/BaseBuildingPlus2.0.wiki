@@ -68,11 +68,11 @@ These are all BBP 2.0 Class Names and their Item Names.
 | BBP_Workbench_Kit | Workbench Kit |
 | BBP_Cement_Mixer_Static | Cement Mixer |
 | **==EXAMPLE DECOR==** | **==EXAMPLE DECOR==** |
-| BBP_Carpet_1 | 
-| BBP_Carpet_2 | 
-| BBP_Plaster_1 | 
-| BBP_Plaster_2 | 
-| BBP_WallPaper_1 | 
-| BBP_WallPaper_2 | 
-| BBP_WallPaper_Mural_1 | 
-| BBP_WallPaper_Mural_2 | 
+| BBP_Carpet_1 | Carpet 1 |
+| BBP_Carpet_2 | Carpet 2 |
+| BBP_Plaster_1 | Plaster 1 |
+| BBP_Plaster_2 | Plaster 2 |
+| BBP_WallPaper_1 | WallPaper 1 |
+| BBP_WallPaper_2 | WallPaper 2 |
+| BBP_WallPaper_Mural_1 | WallPaper Mural 1 |
+| BBP_WallPaper_Mural_2 | WallPaper Mural 2 |
