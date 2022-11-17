@@ -2,7 +2,7 @@
 
 These are all BBPItemPack Class Names and their Item Names.  
 
-| Class Name | Item Names |
+| ### Class Name | ## Item Names |
 | ------------- | ------------- |
 | BBP_Land_Claim_FlagKit | Land Claim Flag Kit |
 | BBP_Land_Claim_Pole | Land Claim Pole |
