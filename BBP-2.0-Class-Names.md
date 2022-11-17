@@ -4,7 +4,7 @@ These are all BBPItemPack items and their object names.
 
 | ObjectName | Items |
 | ------------- | ------------- |
-| **==KITS==** | =======|
+| **====KITS====** | ========|
 | BBP_Land_Claim_FlagKit | Land Claim Flag Kit |
 | BBP_Land_Claim_Pole | Land Claim Pole |
 | BBP_Land_Claim_Flag | Land Claim Flag |
