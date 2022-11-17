@@ -27,8 +27,8 @@
 ## Mod
 * [Installation of BBP and BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Installation-of-BBP-and-BBPItemPack)
 * [Server Config Files](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Server-Config-Files)
-* [BBPItemPack Objects](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack-Objects)
-
+* [BBPItemPack Objects](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack-Class-Names)
+* [BBPItemPack Objects](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack-Class-Names)
 
 ## BBP Legacy
 * [BBP Legacy](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki)
