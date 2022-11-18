@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ## 1. I'm falling through Holograms. How can I walk on holograms?
-This is possible by enabling collision for holograms.  
+This is possible by enabling collision for holograms.
 Change the following setting from 0 into 1: BBP_HologramHasCollision = 1.  
 That setting is located in this file: bbp_settings.json (make sure that is the file on the server side).
 
@@ -27,25 +27,25 @@ T2 Wall + T2 Door = T2 Protection
 T3 Wall + T3 Door = T3 Protection
 
 ## 4. How to raid a Door?
-Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials).
 
 ## 5. How to build a Wall?
-Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials).
 
 ## 6. How to use Snapping?
-Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials).
 
 ## 7. How to Dismantle?
-Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials).
 
 ## 8. How to use Advanced Rotation?
-Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials).
 
 ## 9. How to use the BBP Tape Measure?
-Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)  
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials). 
 
 ## 10. How to use Carpets, Wallpaper and Plaster?
-Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials)
+Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials).
 
 ## 11. Can I make my own custom Carpets, Wallpaper and Plaster?
 Yes, you need to download the following required files: [BaseBuildingPlusExamples](https://steamcommunity.com/sharedfiles/filedetails/?id=2807282161).  
@@ -78,22 +78,27 @@ You can find the pbo’s in the Discord channel: [bbp-files📁](https://discord
 Download this fix on Discord: [BBP_Pole_Fix.pbo](https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125).
 
 ## 14. Can I use materials from my inventory without having to attach them to structures?
-Yes, download this file: [BBP_InvBuild.pbo](https://discord.com/channels/551088611504816171/966062922310762507/993607322465226782).
+Yes, download this .pbo file: [BBP_InvBuild.pbo](https://discord.com/channels/551088611504816171/966062922310762507/993607322465226782).
+Make sure you have enough room in your inventory for the required items!
 
-## 14. Is there a way to get build and/or dismantle information?
+## 15. Can I spawn BBP_Blueprints around the map only to be used once?
+Yes, download this .pbo file: [PaperBlueprint.pbo](https://discord.com/channels/551088611504816171/966062922310762507/1022281659665612900).
+It will allow you to make blueprints from paper.
+
+## 16. Is there a way to get build and/or dismantle information?
 Yes, through CF Tools.
 
-## 15. How can I stop my items and holograms (chests, furniture, boxes, etc.) to stop snapping onto building structures?
-Download this fix on Steam: [hologram fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2878310242)
+## 17. How can I stop my items and holograms (chests, furniture, boxes, etc.) to stop snapping onto building structures?
+Download this fix on Steam: [hologram fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2878310242).
 
-## 15. How do I dismantle the Cement Mixer?
+## 18. How do I dismantle the Cement Mixer?
 You can dismantle the Cement Mixer with a Wrench.
 
-## 16. I have Expansion and BBP and I'm experiencing issues with BBP, what can I do?
+## 19. I have Expansion and BBP and I'm experiencing issues with BBP, what can I do?
 A completely wipe of the server is necessary before adding and after deleting certain Expansion items.
 
-## 17. How do I get rid of a Compile Error?
+## 20. How do I get rid of a Compile Error?
 Compile errors can have many reasons. Sometimes there is a mod loaded in your hosting service that should not be there. Double check the mod list on the server.
 
-## 18. Is your question not in here and are you not getting answers in the Discord?
-Try joining the DayZ allround helpdesk Discord: [Utopia](https://discord.gg/adKUYu4NB8)
+## 21. Is your question not in here and are you not getting answers in the Discord?
+Try joining the DayZ allround helpdesk Discord: [Utopia](https://discord.gg/adKUYu4NB8).
