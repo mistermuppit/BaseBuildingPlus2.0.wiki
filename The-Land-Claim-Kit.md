@@ -4,10 +4,9 @@
 # Land Claim Kit
 
 Land Claim Kits are found in the BBPItemPack, although currently the use is not guaranteed to work.  
-Please use one of either mods below.
+Please use one of either mods below.  
 [Basic Territories](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)  
-[Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
-
+[Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)  
 
 To claim a plot of land, you need to place a Land Claim Kit.  
 Once placed, you can disable and enable building within a 30-meter radius via a switch on the Base Flag Pole (the distance can be configured in BBP_Settings.json).  
