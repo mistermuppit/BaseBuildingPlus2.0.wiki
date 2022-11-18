@@ -1,5 +1,5 @@
 [Go to Downloads](#downloads)  
-[Go to BBP_Settings.json Explained](#bbp_settings.json-explained)
+[Go to BBP_Settings.json Explained](#BBP_Settings.json-Explained)
 
 # Downloads
 All files are saved as .txt files.  
