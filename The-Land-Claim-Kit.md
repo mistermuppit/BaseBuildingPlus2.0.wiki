@@ -3,7 +3,7 @@
 
 # Land Claim Kit
 ![landclaimkit](https://user-images.githubusercontent.com/114594967/202598106-7d20cd9a-0e3d-4fab-a7ec-6af49c000aea.png)
-<img src="https://user-images.githubusercontent.com/114594967/202598106-7d20cd9a-0e3d-4fab-a7ec-6af49c000aea.png" width="400" height="400" title="Land Claim Kit">
+<img src="https://user-images.githubusercontent.com/114594967/202598106-7d20cd9a-0e3d-4fab-a7ec-6af49c000aea.png" width="800" height="600" title="Land Claim Kit">
 
 
 To claim a plot of land, you need to place a Land Claim Kit.  
