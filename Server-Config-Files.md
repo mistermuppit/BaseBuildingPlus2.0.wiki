@@ -11,6 +11,48 @@ To use the files either copy the text into your own file, or change the extensio
 [Download BBP DOOR ONLY RAID.json](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/9873994/BBP.DOOR.ONLY.RAID.txt)  
 [Download vanilla dayz + BBP - breachingcharge.json](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/9873995/vanilla.dayz.%2B.BBP.-.breachingcharge.txt)  
 
+
+
+
+
+
+
+
+
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+
+
+
+
 # BBP_Settings.json Explained
 
 (0 = No | 1 = Yes)  
