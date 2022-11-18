@@ -1,5 +1,4 @@
 [Go to Downloads](#downloads)  
-[Go to ](#)  
 [Go to BBP_Settings.json Explained](#bbp_settings.json explained)
 
 # Downloads
