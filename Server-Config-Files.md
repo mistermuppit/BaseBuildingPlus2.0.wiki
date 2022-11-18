@@ -1,6 +1,8 @@
-## Downloads  
-## BBP_Settings.json Explained  
+[Go to Downloads](#downloads)  
+[Go to ](#)  
+[Go to BBP_Settings.json Explained](#bbp_settings.json explained)
 
+# Downloads
 All files are saved as .txt files.  
 To use the files either copy the text into your own file, or change the extension from .txt to .xml or .json etc.
 
@@ -10,7 +12,7 @@ To use the files either copy the text into your own file, or change the extensio
 [Download BBP DOOR ONLY RAID.json](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/9873994/BBP.DOOR.ONLY.RAID.txt)  
 [Download vanilla dayz + BBP - breachingcharge.json](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/9873995/vanilla.dayz.%2B.BBP.-.breachingcharge.txt)  
 
-## BBP_Settings.json Explained
+# BBP_Settings.json Explained
 
 (0 = No | 1 = Yes)  
 (INT Value = Number without decimals)  
