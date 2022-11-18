@@ -77,6 +77,9 @@ You can find the pbo’s in the Discord channel: [bbp-files📁](https://discord
 ## 13. How come the Land Claim kits disappear when placed?
 Download this fix on Discord: [BBP_Pole_Fix.pbo](https://discord.com/channels/551088611504816171/573502262647717889/983995704831791125).
 
+## 14. Can I use materials from my inventory without having to attach them to structures?
+Yes, download this file: [BBP_InvBuild.pbo](https://discord.com/channels/551088611504816171/966062922310762507/993607322465226782).
+
 ## 14. Is there a way to get build and/or dismantle information?
 Yes, through CF Tools.
 
