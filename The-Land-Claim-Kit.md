@@ -3,7 +3,7 @@
 
 # Land Claim Kit
 
-`NOTE: Land Claim Kits are in the BBPItemPack. Currently it is not guaranteed to work. Please use one of these mods.`  
+`NOTE: Land Claim Kits are in the BBPItemPack. Currently it is not guaranteed to work. Try one of these mods.`  
 [Basic Territories](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)  
 [Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)  
 
