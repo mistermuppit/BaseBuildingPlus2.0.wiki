@@ -10,7 +10,7 @@ This will stop other players from building on your plot of land. The Base Flag P
 Servers can now make claiming land a requirement, before construction is permitted. This is optional in BBP_Settings.json.  
 Base Flag Poles can currently be destroyed with a sledgehammer or hacksaw. They cannot be moved once placed. You can add as many as you can afford/find if you want a larger base.
 
-<img src="https://user-images.githubusercontent.com/114594967/202599907-c5d6f63e-582e-4516-ae48-9f53feb54814.png" title="Land Claim Kit">
+<img src="https://user-images.githubusercontent.com/114594967/202599907-c5d6f63e-582e-4516-ae48-9f53feb54814.png" width="700" title="Land Claim Kit">
 
 By default Land Claim Kits cannot be crafted. They will spawn in the map as loot. This can be disabled by setting the nominal and min values in types.xml to 0. 
 Servers using a Trader mod can add them to the traders using the example TraderConfig.txt included in the info folder.  
@@ -31,4 +31,4 @@ This is great to have in military zones where you don't want bases being built o
 
 `NOTE: Admin No-Build Zones are in the BBPItemPack.`  
 
-<img src="https://user-images.githubusercontent.com/114594967/202598093-ae0f6751-6c60-46ad-b4e3-943bbfcf1808.jpg" title="Admin No-Build Zones">
+<img src="https://user-images.githubusercontent.com/114594967/202598093-ae0f6751-6c60-46ad-b4e3-943bbfcf1808.jpg" width="700" title="Admin No-Build Zones">
