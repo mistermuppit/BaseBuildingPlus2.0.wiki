@@ -16,12 +16,12 @@ To use the files either copy the text into your own file, or change the extensio
 | ------------- | ------------- | ------------- |
 | BBP_DisableCraftVanillaFence | 0 = Enables vanilla kit crafting | 1 = Disables fence kit crafting |
 | BBP_DisableCraftVanillaWatchtower | 0 = Enables watchtower kit crafting | 1 = Disables watchtower kit crafting |
-| BBP_BaseBuildAnywhere | 0 = BBP BASE PARTS CAN'T BE PLACED ON SOME LOCATIONS | 1 = BBP BASE PARTS CAN BE PLACED ANYWHERE |
-| BBP_FlagBuildAnywhere | 0 = VANILLA FLAG KIT CAN'T BE PLACED ON SOME LOCATIONS | 1 = VANILLA FLAG KIT CAN BE PLACED ANYWHERE |
-| BBP_TentBuildAnywhere | 0 = VANILLA TENT CAN'T BE PLACED ON SOME LOCATIONS | 1 = TENT CAN BE PLACED ANYWHERE |
-| BBP_VanillaBuildAnywhere | 0 = VANILLA OBJECTS CAN'T PLACED ON SOME LOCATIONS | 1 = VANILLA OBJECTS CAN BE PLACED ANYWHERE |
-| BBP_SetInfiniteLifetime | 0 = NORMAL LIFETIME, BASE PARTS WILL DESPAWN LIKE NORMAL UNLESS A FLAG IS PRESENT | 1 = RESETS BBP BASE PARTS TO MAX LIFETIME EVERY RESTART, REGARDLESS IF A FLAG IS PRESENT OR NOT |
-| BBP_AdvancedRotation | 0 = DISABLES PITCH AND YAW ROTATION IN THE ADVANCE ROTATION MENU | 1 = ENABLES PITCH AND YAW ROTATION IN THE ROTATION UI |
+| BBP_BaseBuildAnywhere | 0 = BBP base parts can't be placed on some locations | 1 = BBP base parts can be placed anywhere |
+| BBP_FlagBuildAnywhere | 0 = Vanilla flag kit can't be placed on some locations | 1 = Vanilla flag kit can be placed anywhere |
+| BBP_TentBuildAnywhere | 0 = Vanilla tent can't be placed on some locations | 1 = Tent can be placed anywhere |
+| BBP_VanillaBuildAnywhere | 0 = Vanilla objects can't placed on some locations | 1 = Vanilla objects can be placed anywhere |
+| BBP_SetInfiniteLifetime | 0 = Normal lifetime, base parts will despawn like normal unless a flag is present | 1 = Resets BBP base parts to max lifetime every restart, regardless if a flag is present or not |
+| BBP_AdvancedRotation | 0 = Disables Pitch and Yaw rotation in the Advanced Rotation menu | 1 = Enables Pitch and Yaw rotation in the Advanced Rotation menu |
 | BBP_FloatingPlacement | 0 = DISABLES BBP HOLOGRAMS FROM BEING PLACED WHILE FLOATING | 1 = ENABLES BBP HOLOGRAMS TO BE PLACED WHILE FLOATING |
 | BBP_CanRaiseAndLowerHologram | 0 = DISABLES PageUp AND PageDown FROM MOVING HOLOGRAMS UP/DOWN | 1 = ENABLES PageUp AND PageDown TO MOVE HOLOGRAMS UP/DOWN |
 | BBP_HologramHasCollision | 0 = DISABLES FLOOR/ROOF HOLOGRAMS FROM BEING WALKED ON, YOU FALL RIGHT THROUGH THEM | 1 = ENABLES FLOOR/ROOF HOLOGRAMS TO BE WALKED ON |
