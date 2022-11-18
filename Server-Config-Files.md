@@ -1,5 +1,5 @@
-## Downloads
-## BBP_Settings.json Explained
+## Downloads  
+## BBP_Settings.json Explained  
 
 All files are saved as .txt files.  
 To use the files either copy the text into your own file, or change the extension from .txt to .xml or .json etc.
