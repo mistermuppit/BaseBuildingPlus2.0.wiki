@@ -1,5 +1,3 @@
-## BBP 2.0 Class Names
-
 These are all BBP 2.0 Class Names and their Item Names.  
 
 | **Class Name** | **Item Names** |
