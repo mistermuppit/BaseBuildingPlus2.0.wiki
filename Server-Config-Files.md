@@ -18,6 +18,91 @@ To use the files either copy the text into your own file, or change the extensio
 
 
 
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
+
+(0 = No | 1 = Yes)
 
 
 
