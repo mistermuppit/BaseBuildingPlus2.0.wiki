@@ -3,10 +3,6 @@
 
 # Land Claim Kit
 
-`NOTE: Land Claim Kits are in the BBPItemPack. Currently it is not guaranteed to work. Try one of these mods.`  
-[Basic Territories](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)  
-[Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)  
-
 To claim a plot of land, you need to place a Land Claim Kit.  
 Once placed, you can disable and enable building within a 30-meter radius via a switch on the Base Flag Pole (the distance can be configured in BBP_Settings.json).  
 This will stop other players from building on your plot of land. The Base Flag Pole is not bound to your character or base. Make sure you secure it.
@@ -23,6 +19,10 @@ You can craft a Basic Flag to attach to your Base Flag Pole using a knife and ra
 When the Base Flag Pole is switched to Construction Disabled, it restricts all players from placing any object within the radius of the pole. 
 When you are not at your base, keep Construction Disabled so players cannot build into your base and or boost with barrels etc. 
 The Base Flag Pole will default back to Construction Disabled after every server restart as an extra safety precaution.
+
+`NOTE: Land Claim Kits are in the BBPItemPack. Currently it is not guaranteed to work. Try one of these mods.`  
+[Basic Territories](https://steamcommunity.com/sharedfiles/filedetails/?id=2398911445)  
+[Expansion Territory](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)  
 
 # Admin No-Build Zones
 
