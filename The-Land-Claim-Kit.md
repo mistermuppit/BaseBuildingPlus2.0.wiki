@@ -3,8 +3,10 @@
 
 # Land Claim Kit
 
-To claim a plot of land, you need to place a Land Claim Kit. Once placed, you can disable and enable building within a 30-meter radius via a switch on the Base Flag Pole (Distance can be configured in BBP_Settings.json).
-Its purpose is to stop any players from building on your plot of land. The Base Flag Pole is not bound to your character or base. Make sure you secure it.
+To claim a plot of land, you need to place a Land Claim Kit.  
+Once placed, you can disable and enable building within a 30-meter radius via a switch on the Base Flag Pole (the distance can be configured in BBP_Settings.json).  
+This will stop other players from building on your plot of land. The Base Flag Pole is not bound to your character or base. Make sure you secure it.
+
 Servers can now make claiming land a requirement, before construction is permitted. This is optional in BBP_Settings.json.
 Base Flag Poles can currently be destroyed with a sledgehammer or hacksaw. They cannot be moved once placed. You can add as many as you can afford/find if you want a larger base.
 More redundant info
