@@ -11,7 +11,8 @@ To use the files either copy the text into your own file, or change the extensio
 
 (0 = NO | 1 = YES)
 (INT VALUE = NUMBER WITHOUT DECIMALS)
-
+| 1 | 2 | 3 |
+| ------------- | ------------- | ------------- |
 | BBP_DisableCraftVanillaFence | (0 = ENABLE VANILLA KIT CRAFTING)  |  (1 = DISABLE FENCE KIT CRAFTING) |
 | BBP_DisableCraftVanillaWatchtower | (0 = ENABLE WATCHTOWER KIT CRAFTING) | (1 = DISABLE WATCHTOWER KIT CRAFTING)
 | BBP_BaseBuildAnywhere | (0 = BBP BASE PARTS CAN'T BE PLACED ANYWHERE) (1 = BBP BASE PARTS CAN BE PLACED ANYWHERE)
