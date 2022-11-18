@@ -29,5 +29,5 @@
 ## Mod
 * [Installation of BBP and BBPItemPack](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Installation-of-BBP-and-BBPItemPack)
 * [Server Config Files](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Server-Config-Files)
-* [BBP 2.0 Class Names](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-Class-Names)
+* [BBP 2.0 Class Names](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBP-2.0-Class-Names)
 * [BBPItemPack Class Names](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/BBPItemPack-Class-Names)
