@@ -1,5 +1,5 @@
 [Go to Downloads](#downloads)  
-[Go to BBP_Settings.json Explained](#BBP_Settings.json-Explained)
+[Go to BBP_Settings.json Explained](#Settings.json-Explained)
 
 # Downloads
 All files are saved as .txt files.  
@@ -138,7 +138,7 @@ To use the files either copy the text into your own file, or change the extensio
 
 
 
-# BBP_Settings.json Explained
+# Settings.json Explained
 
 (0 = No | 1 = Yes)  
 (INT Value = Number without decimals)  
