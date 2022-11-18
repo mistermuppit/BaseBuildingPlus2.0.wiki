@@ -9,7 +9,7 @@ To use the files either copy the text into your own file, or change the extensio
 
 ## BBP_Settings.json Explained
 
-(0 = NO | 1 = YES)  
+(0 = No | 1 = Yes)  
 (INT Value = Number without decimals)  
 (VAR Value = Written object name)  
 | 1 | 2 | 3 |
