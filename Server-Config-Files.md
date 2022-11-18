@@ -12,7 +12,7 @@ To use the files either copy the text into your own file, or change the extensio
 (0 = No | 1 = Yes)  
 (INT Value = Number without decimals)  
 (VAR Value = Written object name)  
-| 1 | 2 | 3 |
+| Setting Name | (0) or (Value) | (1) or (Value Explanation) |
 | ------------- | ------------- | ------------- |
 | BBP_DisableCraftVanillaFence | 0 = Enables vanilla kit crafting | 1 = Disables fence kit crafting |
 | BBP_DisableCraftVanillaWatchtower | 0 = Enables watchtower kit crafting | 1 = Disables watchtower kit crafting |
