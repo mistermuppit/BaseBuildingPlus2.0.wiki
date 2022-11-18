@@ -4,7 +4,7 @@ These are all BBP 2.0 Class Names and their Item Names.
 
 | **Class Name** | **Item Names** |
 | ------------- | ------------- |
-| **==KITS==** | **==KITS==** |
+| `==KITS==` | `==KITS==` |
 | BBP_Wall_Kit | Wall Kit |
 | BBP_Door_Kit | Door Kit |
 | BBP_Floor_Kit | Floor Kit |
@@ -24,7 +24,7 @@ These are all BBP 2.0 Class Names and their Item Names.
 | BBP_Triangle_Floor_Kit | Triangle Floor Kit |
 | BBP_Triangle_Roof_Kit | Triangle Roof Kit |
 | BBP_Window_Kit | Window Kit |
-| **==BASE PARTS==** | **==BASE PARTS==** |
+| `==BASE PARTS==` | `==BASE PARTS==` |
 | BBP_Bwall | Big Wall |
 | BBP_Swall | Small Wall |
 | BBP_BDoor | Big Door |
@@ -55,7 +55,7 @@ These are all BBP 2.0 Class Names and their Item Names.
 | BBP_Triangle_Broof | Big Triangle Roof |
 | BBP_BWindow | Big Window |
 | BBP_SWindow | Small Window |
-| **==OTHER ITEMS==** | **==OTHER ITEMS==** |
+| `==OTHER ITEMS==` | `==OTHER ITEMS==` |
 | BBP_Cement | Cement Mix |
 | BBP_Mortar_Mix | Mortar Mix |
 | BBP_Concrete_Brick_Pile | Concrete Brick Pile |
@@ -67,7 +67,7 @@ These are all BBP 2.0 Class Names and their Item Names.
 | BBP_Step_Ladder_Kit | Step Ladder Kit |
 | BBP_Workbench_Kit | Workbench Kit |
 | BBP_Cement_Mixer_Static | Cement Mixer |
-| **==EXAMPLE DECOR==** | **==EXAMPLE DECOR==** |
+| `==EXAMPLE DECOR==` | `==EXAMPLE DECOR==` |
 | BBP_Carpet_1 | Carpet 1 |
 | BBP_Carpet_2 | Carpet 2 |
 | BBP_Plaster_1 | Plaster 1 |
