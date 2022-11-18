@@ -19,5 +19,5 @@ The Base Flag Pole will default back to Construction Disabled after every server
 
 # Admin No-Build Zones
 
-Spawn an Admin No-Build Zone sign to prevent any players from building within a 100-meter radius of the sign (Distance can be configured in BBP_Settings.json).
+Spawn an Admin No-Build Zone sign to prevent any players from building within a 100-meter radius of the sign (Distance can be configured in BBP_Settings.json).  
 This is great to have in military zones where you don't want bases being built or trader zones as another example.
