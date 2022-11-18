@@ -21,6 +21,7 @@ When you are not at your base, keep Construction Disabled so players cannot buil
 The Base Flag Pole will default back to Construction Disabled after every server restart as an extra safety precaution.
 
 # Admin No-Build Zones
-![adminbuildzone](https://user-images.githubusercontent.com/114594967/202598093-ae0f6751-6c60-46ad-b4e3-943bbfcf1808.jpg)
+
 Spawn an Admin No-Build Zone sign to prevent any players from building within a 100-meter radius of the sign (Distance can be configured in BBP_Settings.json).  
 This is great to have in military zones where you don't want bases being built or trader zones as another example.
+<img src="https://user-images.githubusercontent.com/114594967/202598093-ae0f6751-6c60-46ad-b4e3-943bbfcf1808.jpg" title="Admin No-Build Zones">
