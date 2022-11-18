@@ -1,5 +1,3 @@
-## BBPItemPack Class Names
-
 These are all BBPItemPack Class Names and their Item Names.  
 
 | **Class Name** | **Item Names** |
