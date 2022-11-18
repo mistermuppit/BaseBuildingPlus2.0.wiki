@@ -12,6 +12,7 @@ Base Flag Poles can currently be destroyed with a sledgehammer or hacksaw. They 
 
 By default Land Claim Kits cannot be crafted. They will spawn in the map as loot. This can be disabled by setting the nominal and min values in types.xml to 0. 
 Servers using a Trader mod can add them to the traders using the example TraderConfig.txt included in the info folder.  
+
 You can craft a Basic Flag to attach to your Base Flag Pole using a knife and rag.  
 When the Base Flag Pole is switched to Construction Disabled, it restricts all players from placing any object within the radius of the pole. 
 When you are not at your base, keep Construction Disabled so players cannot build into your base and or boost with barrels etc. 
