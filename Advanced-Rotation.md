@@ -9,3 +9,8 @@ Roll Rotation moves around the X axis.
 Pitch Rotation moves around the Y axis.  
 Yaw Rotation moves around the Z axis.  
 
+With PageUp and PageDown you can move the entire structure on the axis instead of rolling.
+Click the axis you want to move the structure on first.
+The default for this is vertical movement on the Y Axis.
+Clicking on the X or Z axis will change the direction that PageUp and PageDown will move the structure.
+
