@@ -26,7 +26,7 @@ T2 Wall + T1 Door = T1 Protection
 T2 Wall + T2 Door = T2 Protection  
 T3 Wall + T3 Door = T3 Protection
 
-## 4. How to raid a Door?
+## 4. How to build a Door?
 Check out [Video Tutorials](https://github.com/mistermuppit/BaseBuildingPlus2.0/wiki/Video-Tutorials).
 
 ## 5. How to build a Wall?
