@@ -10,6 +10,7 @@ To use the files either copy the text into your own file, or change the extensio
 [Download BBP_Settings.json](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/9873824/BBP_Settings.txt)  
 [Download BBP DOOR ONLY RAID.json](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/9873994/BBP.DOOR.ONLY.RAID.txt)  
 [Download vanilla dayz + BBP - breachingcharge.json](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/9873995/vanilla.dayz.%2B.BBP.-.breachingcharge.txt)  
+[Download TraderConfigBBP.txt](https://github.com/mistermuppit/BaseBuildingPlus2.0/files/10115078/TraderConfigBBP.txt)  
 
 # BBP_Settings JSON Explained
 
